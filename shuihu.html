@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4ebd9">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no,email=no,address=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>水浒一百单八将 · 性格图鉴｜15题测出你是哪位好汉</title>
+<meta name="description" content="15 道题，12 种性格原型，108 位梁山好汉。测出你的水浒人格，附漫画风插画与深度解析。">
+<style>
+:root{
+  --paper:#f4ebd9; --paper2:#efe2c9; --ink:#1c1815; --ink2:#3c342c;
+  --red:#b5372f; --red2:#8f2721; --gold:#b98d3e; --line:rgba(28,24,21,.14);
+  --shadow:0 18px 40px -22px rgba(40,26,14,.55);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","Kaiti SC","STKaiti",SimSun,serif;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #fdf7ea 0%, rgba(253,247,234,0) 60%),
+    radial-gradient(800px 500px at 100% 100%, rgba(181,55,47,.07), rgba(181,55,47,0) 70%),
+    var(--paper);
+  color:var(--ink); line-height:1.75; overflow-x:hidden;
+  min-height:100vh;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(120,100,70,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(120,100,70,.035) 0 1px, transparent 1px 4px);
+}
+.wrap{position:relative; z-index:1; max-width:760px; margin:0 auto; padding:0 20px 60px}
+.hide{display:none !important}
+
+/* ---------- 封面 ---------- */
+.cover{min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:56px 20px 40px}
+.brand-seal{
+  width:64px;height:64px;border-radius:8px;background:var(--red);color:#f8f0dd;display:grid;place-items:center;
+  font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:34px;letter-spacing:0;box-shadow:0 10px 24px -12px rgba(143,39,33,.8);
+  transform:rotate(-3deg); margin-bottom:22px;
+}
+h1.title{
+  font-size:34px;font-size:clamp(30px,7.6vw,46px); margin:0; letter-spacing:.08em; font-weight:700;
+  font-family:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;
+}
+h1.title em{font-style:normal;color:var(--red)}
+.sub{margin:14px 0 0; color:var(--ink2); letter-spacing:.22em; font-size:13px; opacity:.85}
+.lead{margin:26px auto 0; max-width:30em; font-size:15px; color:var(--ink2)}
+.meta{display:flex;gap:26px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+.meta div{font-size:12px;letter-spacing:.14em;color:var(--ink2);opacity:.8}
+.meta b{display:block;font-size:22px;color:var(--ink);letter-spacing:0;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-size:16px;letter-spacing:.16em;
+  padding:15px 42px;border-radius:2px;background:var(--ink);color:#f7eedb;
+  box-shadow:var(--shadow); transition:transform .18s ease, box-shadow .18s ease, background .18s;
+}
+.btn:hover{transform:translateY(-2px);background:#000}
+.btn:active{transform:translateY(0)}
+.btn.red{background:var(--red)} .btn.red:hover{background:var(--red2)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid rgba(28,24,21,.35);box-shadow:none}
+.btn.ghost:hover{background:rgba(28,24,21,.05)}
+.cta{margin-top:40px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.tiny{font-size:12px;color:var(--ink2);opacity:.62;letter-spacing:.1em}
+.float-svg{position:absolute;pointer-events:none;opacity:.13}
+
+/* ---------- 答题 ---------- */
+.quiz{padding-top:26px; min-height:100vh; display:flex; flex-direction:column}
+.qhead{display:flex;align-items:center;gap:14px;justify-content:space-between;font-size:12px;letter-spacing:.18em;color:var(--ink2)}
+.qhead .left{display:flex;align-items:center;gap:10px}
+.qhead .num{font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:26px;color:var(--red);letter-spacing:0}
+.bar{height:2px;background:var(--line);margin:14px 0 0;position:relative;border-radius:2px;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--red),var(--gold));transition:width .45s cubic-bezier(.3,.8,.3,1)}
+.qbody{flex:1;display:flex;flex-direction:column;justify-content:flex-start;padding:40px 0 10px;padding:clamp(24px,7vh,80px) 0 10px;max-width:640px;margin:0 auto;width:100%}
+.qtext{font-size:23px;font-size:clamp(20px,5.4vw,27px);line-height:1.6;margin:0 0 6px;font-family:"Kaiti SC","STKaiti","KaiTi","Songti SC",serif;letter-spacing:.02em}
+.qhint{font-size:12px;letter-spacing:.16em;color:var(--ink2);opacity:.6;margin-bottom:22px}
+.opts{display:flex;flex-direction:column;gap:11px}
+.opt{
+  position:relative;text-align:left;font-family:inherit;font-size:15.5px;line-height:1.6;color:var(--ink);
+  padding:16px 18px 16px 52px;background:rgba(255,252,244,.72);border:1px solid var(--line);
+  border-radius:3px;cursor:pointer;transition:.18s ease;backdrop-filter:blur(2px);
+}
+.opt .k{position:absolute;left:16px;top:15px;width:24px;height:24px;display:grid;place-items:center;
+  font-size:12px;color:var(--red);border:1px solid rgba(181,55,47,.4);border-radius:50%;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.opt:hover{background:#fffdf7;border-color:rgba(181,55,47,.45);transform:translateX(3px);box-shadow:0 10px 24px -18px rgba(40,26,14,.6)}
+.opt:hover .k{background:var(--red);color:#fff;border-color:var(--red)}
+.opt.sel{background:#fff7e6;border-color:var(--red);box-shadow:0 0 0 1px rgba(181,55,47,.25) inset}
+.qfoot{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-size:12px;letter-spacing:.12em;color:var(--ink2)}
+.linkbtn{background:none;border:none;font-family:inherit;font-size:12.5px;letter-spacing:.12em;color:var(--ink2);
+  cursor:pointer;opacity:.75;padding:8px 2px;border-bottom:1px dashed rgba(28,24,21,.25)}
+.linkbtn:hover{opacity:1;color:var(--red);border-color:rgba(181,55,47,.5)}
+.qstage{animation:fade .38s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* ---------- 结果 ---------- */
+.result{padding-top:28px;animation:fade .5s ease both}
+.rhero{display:flex;gap:22px;align-items:stretch;flex-wrap:wrap}
+.figbox{
+  width:min(310px,48vw); border-radius:6px; overflow:hidden; flex:0 0 auto;
+  box-shadow:0 26px 50px -28px rgba(24,16,8,.75), 0 0 0 1px rgba(201,162,39,.18);
+  background:#12100f;
+}
+.figbox svg{display:block;width:100%;height:auto}
+.rhead{flex:1 1 260px; display:flex;flex-direction:column;justify-content:center;min-width:220px;align-items:flex-start}
+.eyebrow{font-size:11.5px;letter-spacing:.3em;color:var(--red);margin-bottom:8px}
+.rname{font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:42px;font-size:clamp(38px,10vw,58px);line-height:1.1;margin:0;letter-spacing:.06em}
+.rnick{margin:10px 0 0;font-size:15px;letter-spacing:.14em;color:var(--ink2)}
+.rnick b{color:var(--ink)}
+.rstar{display:inline-block;align-self:flex-start;white-space:nowrap;margin-top:14px;padding:5px 12px;
+  border:1px solid rgba(181,55,47,.45);color:var(--red);font-size:12px;letter-spacing:.2em;border-radius:2px}
+.tagline{margin:18px 0 0;font-size:17px;font-family:"Kaiti SC","STKaiti","KaiTi",serif;color:var(--ink)}
+.axishint{margin:14px 0 0;font-size:12.5px;color:var(--ink2);opacity:.72;letter-spacing:.04em}
+.quote{
+  margin:22px 0 0;padding:18px 20px;border-left:3px solid var(--red);background:rgba(255,252,244,.6);
+  font-size:15.5px;font-family:"Kaiti SC","STKaiti","KaiTi",serif;color:var(--ink2);
+}
+section.card{
+  margin-top:26px;padding:24px 22px;background:rgba(255,252,244,.66);
+  border:1px solid var(--line);border-radius:4px;box-shadow:0 14px 34px -30px rgba(40,26,14,.7);
+}
+section.card h2{
+  font-size:14px;letter-spacing:.26em;color:var(--red);margin:0 0 14px;font-weight:400;
+  display:flex;align-items:center;gap:10px;
+}
+section.card h2::after{content:"";flex:1;height:1px;background:var(--line)}
+section.card p{margin:0 0 12px;font-size:15px;color:var(--ink2)}
+section.card p:last-child{margin-bottom:0}
+ul.plain{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+ul.plain li{position:relative;padding-left:18px;font-size:14.5px;color:var(--ink2)}
+ul.plain li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;background:var(--red);border-radius:50%;opacity:.8}
+ul.plain.bad li::before{background:var(--ink2);opacity:.5}
+
+.dims{display:grid;grid-template-columns:1fr;gap:12px}
+.dim{display:grid;grid-template-columns:64px 1fr 34px;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.1em;color:var(--ink2)}
+.dim i{display:block;height:6px;border-radius:3px;background:rgba(28,24,21,.10);position:relative;overflow:hidden}
+.dim i b{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--red),var(--gold));border-radius:3px;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.dim s{text-decoration:none;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair .p{padding:14px 16px;border:1px dashed rgba(28,24,21,.22);border-radius:3px}
+.pair .p span{display:block;font-size:11px;letter-spacing:.2em;color:var(--ink2);opacity:.7;margin-bottom:6px}
+.pair .p b{font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:20px;font-weight:400}
+.pair .p i{font-style:normal;font-size:12px;color:var(--ink2);margin-left:6px;letter-spacing:.1em}
+.pair .p.good b{color:var(--red)}
+
+.alts{display:flex;flex-direction:column;gap:8px}
+.alt{display:flex;align-items:center;gap:12px;font-size:13.5px;color:var(--ink2)}
+.alt u{text-decoration:none;width:76px;letter-spacing:.08em}
+.alt i{flex:1;height:4px;background:rgba(28,24,21,.1);border-radius:2px;position:relative;overflow:hidden}
+.alt i b{position:absolute;left:0;top:0;bottom:0;background:var(--gold);opacity:.75}
+.alt s{text-decoration:none;font-variant-numeric:tabular-nums;font-size:12px;opacity:.6;width:26px;text-align:right}
+
+.rfoot{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;justify-content:center}
+.share-toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#f7eedb;
+  padding:11px 22px;border-radius:2px;font-size:13px;letter-spacing:.14em;opacity:0;pointer-events:none;transition:.28s;z-index:50}
+.share-toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 图鉴 ---------- */
+.atlas{position:fixed;inset:0;background:rgba(20,16,12,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:40;display:flex;align-items:flex-end;justify-content:center}
+.atlas .panel{width:min(760px,100%);max-height:88vh;overflow:auto;background:var(--paper);border-radius:8px 8px 0 0;padding:22px 20px 40px}
+.atlas .top{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-22px;background:var(--paper);padding:6px 0 12px;z-index:2;border-bottom:1px solid var(--line)}
+.atlas h3{margin:0;font-size:15px;letter-spacing:.24em;font-weight:400;color:var(--red);font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.grp-title{margin:20px 0 10px;font-size:12.5px;letter-spacing:.2em;color:var(--ink2);opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.cell{background:rgba(255,252,244,.7);border:1px solid var(--line);border-radius:3px;padding:9px 10px;font-size:12.5px;line-height:1.4}
+.cell b{display:block;font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:15px;font-weight:400;letter-spacing:.06em}
+.cell span{display:block;font-size:11px;color:var(--ink2);opacity:.75;line-height:1.5}
+.cell.me{background:#fff3d9;border-color:var(--red);box-shadow:0 0 0 1px rgba(181,55,47,.3) inset}
+.cell.me b{color:var(--red)}
+
+@media (max-width:560px){
+  .rhero{flex-direction:column;align-items:center;text-align:center}
+  .figbox{width:min(300px,76vw)}
+  .rhead{align-items:center;min-width:0}
+  .rstar{align-self:center}
+  .pair{grid-template-columns:1fr}
+  section.card{padding:20px 16px}
+  .wrap{padding:0 16px 48px}
+  .opt{font-size:15px;padding:14px 16px 14px 48px}
+  .opt .k{top:13px;left:14px}
+}
+
+
+/* ================= 移动端 / 跨设备兼容层 ================= */
+html{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+  background:var(--paper);
+}
+/* iOS Safari 地址栏：用 svh/dvh 动态视口，避免 100vh 过大裁切 */
+@supports (height:1svh){
+  body{min-height:100svh}
+  .cover{min-height:100svh}
+  .quiz{min-height:100svh}
+}
+/* 刘海屏安全区 */
+.wrap{
+  padding-left:max(20px, env(safe-area-inset-left));
+  padding-right:max(20px, env(safe-area-inset-right));
+  padding-bottom:calc(60px + env(safe-area-inset-bottom));
+}
+@media (max-width:560px){
+  .wrap{
+    padding-left:max(16px, env(safe-area-inset-left));
+    padding-right:max(16px, env(safe-area-inset-right));
+    padding-bottom:calc(48px + env(safe-area-inset-bottom));
+  }
+}
+/* 触摸设备：hover 不粘滞、不位移 */
+@media (hover:none){
+  .opt:hover{background:rgba(255,252,244,.72);border-color:var(--line);transform:none;box-shadow:none}
+  .opt:hover .k{background:transparent;color:var(--red);border-color:rgba(181,55,47,.4)}
+  .btn:hover{transform:none;background:var(--ink)}
+  .btn.red:hover{background:var(--red)}
+  .btn.ghost:hover{background:transparent}
+  .linkbtn:hover{color:var(--ink2);border-color:rgba(28,24,21,.25)}
+}
+.opt:active{background:#fff7e6;border-color:rgba(181,55,47,.45)}
+.btn:active{transform:scale(.985)}
+/* 图鉴面板：触摸滚动 + 回弹隔离 */
+.atlas{-webkit-overflow-scrolling:touch}
+.atlas .panel{
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior:contain;
+  max-height:88vh;
+  padding-bottom:calc(40px + env(safe-area-inset-bottom));
+}
+@supports (height:1dvh){ .atlas .panel{max-height:88dvh} }
+/* 极窄屏（iPhone SE 一代 / 老 Android 320px） */
+@media (max-width:340px){
+  .opt{font-size:14.5px;padding:13px 14px 13px 44px}
+  .opt .k{left:12px;top:12px;width:22px;height:22px;font-size:11px}
+  .qtext{font-size:19px}
+  .rname{font-size:34px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+  .rfoot .btn{padding:13px 24px;font-size:15px}
+  .cover .meta{gap:18px}
+}
+/* 横屏矮屏 */
+@media (max-height:480px) and (orientation:landscape){
+  .cover{min-height:auto;padding-top:34px;padding-bottom:34px}
+  .qbody{padding-top:18px}
+}
+/* 平板 / 桌面读感 */
+@media (min-width:900px){
+  .wrap{max-width:820px}
+  section.card{padding:28px 26px}
+}
+/* 尊重系统「减少动态效果」 */
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
+
+/* 复制兜底弹层 */
+.copybox{position:fixed;inset:0;z-index:60;background:rgba(20,16,12,.55);display:flex;align-items:center;justify-content:center;padding:24px}
+.copybox-in{width:min(440px,100%);background:var(--paper);border-radius:4px;padding:20px 18px;box-shadow:var(--shadow)}
+.copybox-t{font-size:12.5px;letter-spacing:.1em;color:var(--ink2);margin-bottom:10px}
+.copybox textarea{width:100%;height:132px;resize:none;font-family:inherit;font-size:13.5px;line-height:1.6;
+  color:var(--ink);background:#fffdf7;border:1px solid var(--line);border-radius:3px;padding:10px}
+.copybox button{margin-top:14px;width:100%;padding:12px}
+/* 极窄屏文案收缩 */
+@media (max-width:360px){
+  .sub{letter-spacing:.1em;font-size:12px}
+  .lead{font-size:14px}
+  .tiny{letter-spacing:.06em}
+  .meta div{font-size:11.5px}
+}
+@media (max-height:700px){
+  .cover{padding-top:34px;padding-bottom:24px}
+  .brand-seal{width:56px;height:56px;font-size:30px;margin-bottom:16px}
+  .cta{margin-top:28px}
+}
+
+/* 老内核兜底（Safari <14.1 / Chrome <87：无 inset、无 flex gap、无 svh） */
+@supports not (inset: 0px){
+  .atlas{top:0;right:0;bottom:0;left:0}
+  .copybox{top:0;right:0;bottom:0;left:0}
+  .opts>.opt+.opt{margin-top:11px}
+  .meta>div{margin:0 10px}
+  .rfoot>.btn{margin:4px}
+  .grid>.cell{margin:4px}
+  ul.plain>li+li{margin-top:10px}
+  .alts>.alt+.alt{margin-top:8px}
+  .dims>.dim+.dim{margin-top:12px}
+}
+/* 不支持 dynamic viewport 时退回 100vh */
+@supports not (height: 1svh){
+  .cover,.quiz{min-height:100vh}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 封面 -->
+  <section id="cover" class="cover">
+    <div class="brand-seal">梁</div>
+    <h1 class="title">水浒一百单八将<br><em>性格图鉴</em></h1>
+    <p class="sub">十五问 · 一百零八人 · 你是哪一个</p>
+    <p class="lead">梁山泊上人各有性：有人一诺千金，有人精于算计，有人提刀就上，有人守着灶火过一生。<br>回答十五个问题，看看你的性情落在哪一张面孔上。</p>
+    <div class="meta">
+      <div><b>15</b>道题</div>
+      <div><b>108</b>位好汉</div>
+      <div><b>12</b>种原型</div>
+    </div>
+    <div class="cta">
+      <button class="btn red" id="startBtn">开始测一测</button>
+      <span class="tiny">凭直觉作答 · 约 3 分钟 · 键盘 1-4 亦可</span>
+    </div>
+  </section>
+
+  <!-- 答题 -->
+  <section id="quiz" class="quiz hide">
+    <div class="qhead">
+      <div class="left"><span class="num" id="qnum">01</span><span>/ <span id="qtotal">15</span> 题</span></div>
+      <div>梁山问心</div>
+    </div>
+    <div class="bar"><i id="qbar"></i></div>
+    <div class="qbody" id="qstage">
+      <h2 class="qtext" id="qtext"></h2>
+      <p class="qhint">选最像你的那一个，别想太久</p>
+      <div class="opts" id="opts"></div>
+    </div>
+    <div class="qfoot">
+      <button class="linkbtn" id="backBtn" style="visibility:hidden">← 上一题</button>
+      <span style="opacity:.55">凭第一感觉</span>
+    </div>
+  </section>
+
+  <!-- 结果 -->
+  <section id="result" class="result hide">
+    <div class="rhero">
+      <div class="figbox" id="figbox"></div>
+      <div class="rhead">
+        <div class="eyebrow" id="eyebrow"></div>
+        <h2 class="rname" id="rname"></h2>
+        <p class="rnick" id="rnick"></p>
+        <span class="rstar" id="rstar"></span>
+        <p class="tagline" id="tagline"></p>
+      </div>
+    </div>
+
+    <p class="quote" id="quote"></p>
+
+    <section class="card">
+      <h2>性格底色</h2>
+      <p id="pos"></p>
+      <p id="core"></p>
+    </section>
+
+    <section class="card">
+      <h2>你的强项</h2>
+      <ul class="plain" id="strong"></ul>
+    </section>
+
+    <section class="card">
+      <h2>你的软肋</h2>
+      <ul class="plain bad" id="weak"></ul>
+    </section>
+
+    <section class="card">
+      <h2>性格刻度</h2>
+      <div class="dims" id="dims"></div>
+      <div class="dims" id="axis" style="margin-top:16px;padding-top:16px;border-top:1px dashed rgba(28,24,21,.16)"></div>
+      <p class="axishint">外放度：越靠右越愿意站在人前；刚烈度：越靠右越倾向于正面硬碰。</p>
+    </section>
+
+    <section class="card">
+      <h2>人际磁场</h2>
+      <p id="socialtxt"></p>
+      <div class="pair" id="pair" style="margin-top:16px"></div>
+    </section>
+
+    <section class="card">
+      <h2>水浒一刻</h2>
+      <p id="scene" style="font-family:'STKaiti','KaiTi',serif;font-size:16px;color:var(--ink)"></p>
+    </section>
+
+    <section class="card">
+      <h2>其余可能</h2>
+      <div class="alts" id="alts"></div>
+    </section>
+
+    <div class="rfoot">
+      <button class="btn red" id="shareBtn">复制我的结果</button>
+      <button class="btn ghost" id="atlasBtn">查看一百零八将</button>
+      <button class="btn ghost" id="againBtn">重新测一次</button>
+    </div>
+  </section>
+
+</div>
+
+<!-- 108 将图鉴 -->
+<div id="atlas" class="atlas hide">
+  <div class="panel">
+    <div class="top">
+      <h3>水浒一百单八将 · 全图鉴</h3>
+      <button class="linkbtn" id="atlasClose">关闭 ✕</button>
+    </div>
+    <div id="atlasBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="share-toast"></div>
+
+<script>
+
+/* ===== 水浒 108 将 · 性格测试 数据层 ===== */
+
+// 12 大性格原型（每个原型下 9 位好汉，按 [内敛..外放] x [稳健..激进] 3x3 排布）
+const GROUPS = {
+  g1: {
+    key:'g1', name:'赤诚肝胆', sub:'义气担当型', seal:'义',
+    tag:'你把别人的事，当成自己的事',
+    pos:'梁山泊里那个永远在替人收尾的角色：人情是你的货币，担当是你的本能。',
+    core:'你的第一反应几乎总是「人」而不是「事」。谁难过、谁被欺负、谁欠了钱，你比当事人记得还清。你不擅长冷眼旁观，也不喜欢把人分成有用和没用两类。这让你在人群里像一座随时能靠岸的码头，但也让你常常替别人的选择背账。',
+    strong:['兑现承诺的能力极强，答应过的事几乎不会烂尾','天生的人际黏合剂，冲突时大家愿意听你一句','关键时刻敢兜底，不怕做那个先站出来的人'],
+    weak:['界线模糊，容易被"人情"绑住手脚','不太会拒绝，最后往往自己吃亏','太在乎"够不够意思"，容易为无谓的证明付出代价'],
+    social:'你身边总有一圈人，热闹是你撑起来的。但要小心：给出去的太多，会让别人习惯性地只取不予。真朋友会回头，其余的人只会记得你的好用。',
+    scene:'雪夜，有人敲门说欠了赌债。你披衣起身，先问对方冷不冷，再问差多少钱。',
+    match:'燕青', clash:'李云',
+    dims:[96,58,72,80,52]
+  },
+  g2: {
+    key:'g2', name:'神机妙算', sub:'谋略智囊型', seal:'智',
+    tag:'你习惯先看棋盘，再动手',
+    pos:'军师帐里那盏一直亮着的灯：别人在想怎么办，你在想有几条路、哪条最便宜。',
+    core:'你对世界的默认态度是「先弄明白再说」。信息、规则、成本、后手，你在心里过一遍才开口。你不太喜欢情绪化的场合，因为那让判断失真。你的强项是能把复杂问题拆成几块，再用最省力的方式拼起来——这让你在混乱里显得格外镇定。',
+    strong:['拆解问题的能力一流，越复杂越来劲','预判准，常能在事情坏掉之前先补上','冷静，不被情绪带着跑'],
+    weak:['想得太多，容易迟迟不下场','习惯把功劳让出去，久了会被人当成"没有野心"','对"不够聪明的人"耐心有限'],
+    social:'你不靠热情交朋友，靠的是"靠谱"。别人遇事第一个想到你，但也常常只在需要方案时才想到你。',
+    scene:'众人拍桌子要打，你按住杯沿：先算粮草几日到，再算对方援军几日到。',
+    match:'鲁智深', clash:'李逵',
+    dims:[56,97,44,86,78]
+  },
+  g3: {
+    key:'g3', name:'烈焰先锋', sub:'勇猛直冲型', seal:'勇',
+    tag:'先冲上去，路自然会出来',
+    pos:'阵前那杆最先立起来的枪：你不擅长绕，擅长破。',
+    core:'你的能量是往前顶的。想清楚了要干，你会立刻动手；想不清楚，你也会先动起来再修正。你身上有一种让人安心的莽——因为关键时刻你不会退。你不喜欢拖泥带水，也不喜欢话里有话，被冒犯了会当场炸，炸完就翻篇。',
+    strong:['执行力极强，是那个"真的会去做"的人','在压力下反而更稳，越乱越敢上','心直，不记仇，相处成本低'],
+    weak:['容易先做后想，为冲动买单','对细碎的规则不耐烦，常在小事上翻车','情绪来得快，容易误伤身边的人'],
+    social:'你的朋友分两种：一起打过仗的，和还没打过仗的。前者对你几乎无条件，后者常被你吓到。',
+    scene:'城门还没开，你已经把刀横在肩上：等人开门，不如把门砸了。',
+    match:'吴用', clash:'裴宣',
+    dims:[70,42,96,34,60]
+  },
+  g4: {
+    key:'g4', name:'快意江湖', sub:'豪爽洒脱型', seal:'快',
+    tag:'酒要大口喝，话要当面说',
+    pos:'大碗喝酒、大块吃肉的那位：你把日子过成了一场不散场的热闹。',
+    core:'你身上有一种野生的生命力。喜欢就是喜欢，讨厌就是讨厌，中间没有太多灰。你不太会为长远的事焦虑，因为你相信"船到桥头自然直"。别人觉得你活得糙，其实你只是把力气花在当下这一刻——而这份松弛，恰恰是很多人求不到的。',
+    strong:['感染力强，能把沉闷的场子救活','抗压，天塌下来也能先睡一觉','真诚，不玩心机，容易赢得信任'],
+    weak:['计划性弱，容易把重要的事拖成烂摊子','情绪外放，说话不留余地，容易得罪人','对"节制"这件事缺乏兴趣'],
+    social:'你的圈子很宽，但真正走进你心里的人不多。你不怕没人陪，你怕的是没意思。',
+    scene:'押解路上的囚车旁，你先递过去一壶酒：喝完再说你是不是冤枉的。',
+    match:'公孙胜', clash:'裴宣',
+    dims:[78,50,82,44,88]
+  },
+  g5: {
+    key:'g5', name:'万夫莫敌', sub:'强者自尊型', seal:'绝',
+    tag:'你要的不是赢，是不可替代',
+    pos:'一身的本事压在身上，走到哪儿都自带半分压迫感。',
+    core:'你对自己的要求高得近乎苛刻。别人做到八十分就交差，你要做到能拿得出手。你嘴上不承认在意评价，心里却比谁都清楚别人怎么看你。你要强，但不是为了压人，而是不能容忍自己"不过如此"。这让你成长很快，也让你很难真正放松。',
+    strong:['专业度极高，是团队里"最后的底牌"','自律，能长期做别人坚持不了的事','临场稳，越大的场面越兴奋'],
+    weak:['自尊心重，被否定时反应过大','不容易示弱，累到极限也不肯说','容易用"标准"去要求别人，显得不好接近'],
+    social:'你吸引的是慕强的人，也容易招来想踩你的人。真正的朋友往往是被你打败过、又心甘情愿留下来的人。',
+    scene:'众人推让头把交椅，你把枪往地上一插：谁不服，先赢了我再说话。',
+    match:'时迁', clash:'穆春',
+    dims:[64,72,93,70,48]
+  },
+  g6: {
+    key:'g6', name:'水泊浪客', sub:'自由机敏型', seal:'浪',
+    tag:'水往哪儿流，你往哪儿走',
+    pos:'一脚踏在船头，风浪越大，你越像回了家。',
+    core:'你天生不喜欢被框住。规矩、编制、长期承诺，都会让你有点喘不过气。你在变动里反而机敏：风向一变，你比谁都快。你不争不是没能力，而是觉得争来的东西要付的代价太贵。你要的是自在——能自由决定今天在哪儿、跟谁在一起。',
+    strong:['适应力强，换个环境三天就能上手','对局势敏感，总能提前半步抽身','不被面子绑架，能屈能伸'],
+    weak:['长期主义偏弱，容易半途换方向','边界感随性，常被人觉得"不靠谱"','不喜欢被需要，会躲开太黏的关系'],
+    social:'你人缘好，但不深。你擅长和一船人笑闹，也擅长一个人坐在船尾发呆。',
+    scene:'官船追到湖心，你把外衣一脱跳进水里：来追啊，水里见。',
+    match:'宋江', clash:'黄信',
+    dims:[62,60,76,46,92]
+  },
+  g7: {
+    key:'g7', name:'暗影行者', sub:'隐忍执行型', seal:'隐',
+    tag:'最安静的位置，握着最要紧的线',
+    pos:'灯下看不见的那个人：事成了，没人记得你；事砸了，所有人回头找你。',
+    core:'你擅长在暗处把事办成。不爱表态，不爱站在光里，但你需要的信息、需要的那一手，永远比别人早到。你能忍常人不能忍的委屈，因为你清楚自己要的是结果，不是掌声。你的沉默不是没想法，是把想法都收进了口袋。',
+    strong:['执行力精准，交代的事几乎不需要复查','观察力强，能读懂别人没说的话','耐得住寂寞，也扛得住脏活'],
+    weak:['不表达，容易被误读成冷漠或心机','长期被低估，会有怨气但不外露','对"被看见"的渴望其实很深，只是不肯承认'],
+    social:'你朋友少而稳。你不喜欢社交场合，但在小圈子里你是最可信的那个人。',
+    scene:'三更，城墙上多了一根绳子。天亮时城门从里面开了，没人知道是谁系的。',
+    match:'卢俊义', clash:'秦明',
+    dims:[70,82,58,90,72]
+  },
+  g8: {
+    key:'g8', name:'铁面规则', sub:'秩序严谨型', seal:'律',
+    tag:'对就是对，错就是错',
+    pos:'军中执法的那块铁：谁都怕它，但谁都靠它。',
+    core:'你相信秩序能救人多过人情。凡事有章程、有记录、有责任人，你才踏实。你不是不通情理，只是不愿意用"特殊情况"去破例——因为你见过太多破例最后变成灾难。你的可靠是沉默的、不带表演的，也因此常常被当成理所当然。',
+    strong:['条理清楚，事事有回音','公正，能扛住人情的压力','稳定，是混乱场面里的锚'],
+    weak:['偏硬，缺弹性，容易把人推远','对"例外"容忍度低，显得不近人情','不太会用柔软的方式表达关心'],
+    social:'别人敬你，也怕你。你其实不冷，只是不擅长把温度说出口。',
+    scene:'兄弟们要私分缴获，你把账簿摊在桌上：一两一钱，都记上。',
+    match:'孙二娘', clash:'时迁',
+    dims:[75,78,68,95,44]
+  },
+  g9: {
+    key:'g9', name:'孤高执念', sub:'内敛执拗型', seal:'执',
+    tag:'心里那页，一直没翻过去',
+    pos:'话少，藏得深，一旦认死理就再也不回头。',
+    core:'你外表平静，内里执拗。很多事你不说，不是因为不在意，而是觉得说了也没用。你会把委屈一件件叠好收起来，然后在某个时刻全部兑现。你对自己格外苛刻，对世界也不太信任——但你其实极重情，只是把感情压在最底下，轻易不给人看。',
+    strong:['意志力惊人，能一个人扛完整个长夜','对认定的事极度忠诚','内心独立，不随波逐流'],
+    weak:['容易内耗，把情绪都憋成内伤','记仇，且不肯和解','钻牛角尖，明知不对也停不下来'],
+    social:'你不太主动，但一旦把谁划进"自己人"，就再也不会往外划。',
+    scene:'雪落了一夜，你在庙门外站到天亮，一句话没说，第二天才动刀。',
+    match:'鲁智深', clash:'燕青',
+    dims:[68,64,80,92,38]
+  },
+  g10: {
+    key:'g10', name:'孤胆烈性', sub:'独立果决型', seal:'孤',
+    tag:'一个人，也够了',
+    pos:'不需要盟友也能把事情办成的那种人。',
+    core:'你有一种近乎冷漠的独立。不是不合群，是觉得很多社交没必要。你的判断全凭自己，你的行动也自己负责。别人劝你、拦你，你听，但不一定改。你狠的时候连自己都怕，可你一旦认了谁，护起来也不留余地。',
+    strong:['决策果断，不拖泥带水','承受力强，能一个人扛住压力','不装，不演，真实得让人不敢轻视'],
+    weak:['不容易求助，容易把自己困死在死胡同','对人有成见就很难改','锋利，容易伤到亲近的人'],
+    social:'你不缺人陪，缺的是"值得"。多数关系在你这里只有两档：无所谓，和拼命护。',
+    scene:'酒楼上，你放下酒碗，只说一句：这事我自己来。',
+    match:'萧让', clash:'宋江',
+    dims:[58,70,91,84,52]
+  },
+  g11: {
+    key:'g11', name:'烟火人情', sub:'务实护家型', seal:'家',
+    tag:'灶上有火，门口有人',
+    pos:'把日子过得热气腾腾的那种人：不惊天动地，但谁都离不开。',
+    core:'你的重心在"人怎么过日子"上。柴米油盐、谁家有事、谁跟谁闹了别扭，你都放在心上。你热心，也有点爱管；你能干，也有点爱唠叨。你不追求传奇，你要的是一群人踏踏实实在一起，遇事有人帮，饭后有话说。',
+    strong:['极强的现实感，能把烂摊子收拾干净','人情练达，知道话该怎么说','有韧性，日子再难也能过出滋味'],
+    weak:['容易把自己的需求排在最后','操心过度，常为了别人的事耗掉自己','有时过于务实，对"浪漫"和"远方"没兴趣'],
+    social:'你是那种"谁家有事都会想到"的人。你的价值不在高光时刻，在每一个平常日子里。',
+    scene:'年关将近，你把腌好的肉分给三家邻居：都不容易，先过年。',
+    match:'武松', clash:'公孙胜',
+    dims:[88,60,66,74,70]
+  },
+  g12: {
+    key:'g12', name:'圆融机变', sub:'玲珑通透型', seal:'巧',
+    tag:'见人三分笑，转身全看透',
+    pos:'谁都能聊得来，也谁都没真正拿住你。',
+    core:'你极会看人，也极会收场。什么场合说什么话，什么人给什么面子，你几乎不用想。别人以为你随和，其实你心里有清楚的判断——只是不轻易亮出来。你能在复杂的人际里活得轻松，因为你从不把话说死，也从不把路走绝。',
+    strong:['情商高，是天然的"关系润滑剂"','反应快，场面话和真本事都不缺','进退有度，很少把自己逼到墙角'],
+    weak:['容易显得不够"真"，让人觉得有距离','回避正面冲突，问题会积压','太会权衡，反而难做决绝的选择'],
+    social:'你的通讯录很长，真话很少说。谁能听到你的真话，就说明你已经把他当过命的人了。',
+    scene:'两边正要拔刀，你端着酒走过去，笑着说：都是自家兄弟，先喝一杯。',
+    match:'武松', clash:'雷横',
+    dims:[70,86,64,58,95]
+  }
+};
+
+// 每组的 9 位好汉，槽位顺序：y=0稳健/1中庸/2激进 × x=0内敛/1平衡/2外放
+const ROSTER = {
+  g1: [
+    ['李应','扑天雕','天富星','不争不抢，账目清楚，实力藏在袖子里。'],
+    ['朱仝','美髯公','天满星','讲情面也讲分寸，是那种能把事办圆的人。'],
+    ['宋江','呼保义','天魁星','一张嘴能聚人心，一双手总在替别人收拾摊子。'],
+    ['柴进','小旋风','天贵星','花钱不问回报，朋友圈里那个永远买单的贵公子。'],
+    ['施恩','金眼彪','地伏星','先讲情义，再算得失，两样都不肯丢。'],
+    ['穆弘','没遮拦','天究星','看着大大咧咧，真要担事时寸步不退。'],
+    ['宋清','铁扇子','地俊星','话少，事稳，站在哥哥身后也不觉得委屈。'],
+    ['杜兴','鬼脸儿','地全星','认准一个人就死心塌地，别的事都懒得掺和。'],
+    ['雷横','插翅虎','天退星','火气先到，道理后到，打完架还记得替对方说句好话。']
+  ],
+  g2: [
+    ['萧让','圣手书生','地文星','笔比刀快，规矩比人硬，字里藏着判断。'],
+    ['蒋敬','神算子','地会星','心里有一本账，谁欠谁多少，从来不含糊。'],
+    ['安道全','神医','地灵星','不争不辩，只把手上的活做到无人能替。'],
+    ['金大坚','玉臂匠','地巧星','一门手艺磨到深处，比什么口号都硬。'],
+    ['吴用','智多星','天机星','眉头一皱，别人三天的路你半天走完。'],
+    ['朱武','神机军师','地魁星','看得清局势，说得清轻重，却懒得抢风头。'],
+    ['汤隆','金钱豹子','地孤星','看见机械就手痒，能修好的东西绝不认输。'],
+    ['凌振','轰天雷','地轴星','对爆发力有执念，做事喜欢一次到位。'],
+    ['公孙胜','入云龙','天闲星','信自己那套法则，别人觉得玄，你觉得准。']
+  ],
+  g3: [
+    ['彭玘','天目将','地英星','脾气不写在脸上，力气全用在关键处。'],
+    ['韩滔','百胜将','地威星','名声不响，冲锋时却总在最前面。'],
+    ['宣赞','丑郡马','地杰星','长得不好惹，脾气也确实不好惹。'],
+    ['龚旺','花项虎','地捷星','话不多，动手比说话快。'],
+    ['索超','急先锋','天空星','事情一急，你的速度比思考快半步。'],
+    ['秦明','霹雳火','天猛星','一点就着，着完就忘，从不记隔夜仇。'],
+    ['李衮','飞天大圣','地走星','气势先压过去，剩下的交给队友。'],
+    ['项充','八臂哪吒','地飞星','你要的是痛快，不是辩论。'],
+    ['李逵','黑旋风','天杀星','认准的人拼命护，认准的理死不退。']
+  ],
+  g4: [
+    ['李忠','打虎将','地僻星','算得清小账，也守得住大节。'],
+    ['薛永','病大虫','地幽星','在哪儿都能混口饭，靠的是手上真功夫。'],
+    ['燕顺','锦毛虎','地强星','一桌酒能喝出三个兄弟，江湖气是本能。'],
+    ['石勇','石将军','地丑星','直肠直肚，最烦弯弯绕。'],
+    ['史进','九纹龙','天微星','少年气一直没散，做事先图个痛快。'],
+    ['刘唐','赤发鬼','天异星','粗豪里有分寸，敢冲也敢认。'],
+    ['周通','小霸王','地空星','有点痞，有点逗，坏不到骨子里。'],
+    ['阮小七','活阎罗','天败星','天生反骨，越是规矩越要顶一句。'],
+    ['鲁智深','花和尚','天孤星','见不得人间不平事，拳头比嘴快。']
+  ],
+  g5: [
+    ['徐宁','金枪手','天佑星','专业能力是你的底气，也是你的软肋。'],
+    ['孙立','病尉迟','地勇星','实力稳当，从不靠嘴证明。'],
+    ['张清','没羽箭','天捷星','有一手绝活，也爱让人看看这手绝活。'],
+    ['林冲','豹子头','天雄星','忍到极限才动手，一动手就再无回头。'],
+    ['杨志','青面兽','天暗星','背着一身本事，总觉得差一口气。'],
+    ['花荣','小李广','天英星','场面越冷，你越像那个压得住场的人。'],
+    ['关胜','大刀','天勇星','扛着名分活，行为举止都得对得起它。'],
+    ['呼延灼','双鞭','天威星','讲章法、讲出身，做事要有个正名。'],
+    ['卢俊义','玉麒麟','天罡星','天生要做第一，可惜第一总是最孤独。']
+  ],
+  g6: [
+    ['孟康','玉幡竿','地满星','安静做船，让别人去划。'],
+    ['童威','出洞蛟','地进星','跟着浪走，不跟人争。'],
+    ['张顺','浪里白条','天损星','在自己的水域里，你从不认输。'],
+    ['童猛','翻江蜃','地退星','不吭声，但水里的事你都清楚。'],
+    ['张横','船火儿','天平星','说干就干，风浪越大越来劲。'],
+    ['李俊','混江龙','天寿星','看得远比走得稳，敢在最热的时候抽身。'],
+    ['阮小二','立地太岁','天剑星','硬气写在骨头上，从不用解释。'],
+    ['阮小五','短命二郎','天罪星','苦也笑，累也唱，日子得自己找乐。'],
+    ['王定六','活闪婆','地劣星','眼快手快脚快，乱局里你最灵活。']
+  ],
+  g7: [
+    ['朱贵','旱地忽律','地囚星','你在最不起眼的位置，掌握最关键的消息。'],
+    ['蔡福','铁臂膊','地平星','沉默是职业习惯，也是自我保护。'],
+    ['蔡庆','一枝花','地损星','干着最冷的活，心里留着一点花。'],
+    ['乐和','铁叫子','地乐星','一张嘴能救场，一身本事不显山。'],
+    ['时迁','鼓上蚤','地贼星','别人进不去的地方，你从来不走正门。'],
+    ['白胜','白日鼠','地耗星','滑不留手，落到难处也能自己找台阶。'],
+    ['郁保四','险道神','地健星','大块头，小要求，做好分内的事就够。'],
+    ['段景住','金毛犬','地狗星','专挑别人不敢碰的东西下手。'],
+    ['李立','催命判官','地奴星','对世界不太客气，对自己更狠。']
+  ],
+  g8: [
+    ['郝思文','井木犴','地雄星','稳字当头，做事不留口子。'],
+    ['黄信','镇三山','地煞星','讲规矩讲到近乎固执，但没人能挑出错。'],
+    ['单廷圭','圣水将','地奇星','按阵图走，不打没准备的仗。'],
+    ['欧鹏','摩云金翅','地阔星','守得住阵地，也守得住承诺。'],
+    ['魏定国','神火将','地猛星','出手讲时机，从不白白浪费力气。'],
+    ['邓飞','火眼狻猊','地阖星','看见不平就要管，管了就要管到底。'],
+    ['李云','青眼虎','地察星','你信职责胜过信人情。'],
+    ['杨林','锦豹子','地暗星','低调但可靠，是团队里补位的那个人。'],
+    ['裴宣','铁面孔目','地正星','黑是黑，白是白，你受不了灰色地带。']
+  ],
+  g9: [
+    ['杜迁','摸着天','地妖星','资历很深，脾气很浅。'],
+    ['陈达','跳涧虎','地周星','莽归莽，义气一点不少。'],
+    ['杨春','白花蛇','地隐星','跟着走，也从不掉队。'],
+    ['邹渊','出林龙','地短星','闷头做事，心里有杆秤。'],
+    ['邹润','独角龙','地角星','头硬脖子硬，认死理。'],
+    ['杨雄','病关索','天牢星','闷在心里的事太多，说出口的太少。'],
+    ['解珍','两头蛇','天暴星','一根筋往前钻，钻到自己都出不来。'],
+    ['解宝','双尾蝎','天哭星','你护短，护到不讲道理。'],
+    ['石秀','拼命三郎','天慧星','一旦下定决心，连自己都劝不回。']
+  ],
+  g10: [
+    ['宋万','云里金刚','地魔星','老资格，不争位，也不求人。'],
+    ['曹正','操刀鬼','地稽星','会做事，也会算账，务实得让人放心。'],
+    ['郑天寿','白面郎君','地异星','好看、安静，被低估是常事。'],
+    ['侯健','通臂猿','地遂星','手上一根线，能把散的东西缝起来。'],
+    ['马麟','铁笛仙','地明星','文武都沾一点，偏偏不爱张扬。'],
+    ['吕方','小温侯','地佐星','照着偶像活，慢慢也活成了自己。'],
+    ['焦挺','没面目','地恶星','不喜欢的人，你连敷衍都省了。'],
+    ['董平','双枪将','天立星','风头要抢，人也敢爱，代价自己担。'],
+    ['武松','行者','天伤星','一个人就够了，理由从来不需要给。']
+  ],
+  g11: [
+    ['陶宗旺','九尾龟','地理星','把日子过扎实，比什么理想都实在。'],
+    ['张青','菜园子','地刑星','做人留余地，做事留后手。'],
+    ['孙二娘','母夜叉','地壮星','看着泼辣，义气比谁都实。'],
+    ['孙新','小尉迟','地数星','不声不响，把家里家外都摆平。'],
+    ['顾大嫂','母大虫','地阴星','热心得有点霸道，可没人真讨厌你。'],
+    ['朱富','笑面虎','地藏星','和气生财，笑脸底下有主意。'],
+    ['王英','矮脚虎','地微星','有点小心思，也有点小可爱。'],
+    ['扈三娘','一丈青','地慧星','本事够大，命却常被别人安排。'],
+    ['穆春','小遮拦','地镇星','仗着靠山挺横，靠山一倒也懂得低头。']
+  ],
+  g12: [
+    ['皇甫端','紫髯伯','地兽星','专业安静，靠本事吃饭，不靠热闹。'],
+    ['郭盛','赛仁贵','地佑星','稳得像块盾，攻守都不抢戏。'],
+    ['戴宗','神行太保','天速星','脚程快，消息灵，谁都愿意跟你搭上线。'],
+    ['孔明','毛头星','地猖星','跟着感觉走，走到哪儿算哪儿。'],
+    ['丁得孙','中箭虎','地速星','不显眼，但缺了你阵就散了。'],
+    ['燕青','浪子','天巧星','会看人、会来事、会收场，样样都恰到好处。'],
+    ['孔亮','独火星','地狂星','直来直去，活得轻快。'],
+    ['鲍旭','丧门神','地暴星','狠起来自己都怕，讲义气时也一样狠。'],
+    ['樊瑞','混世魔王','地然星','信自己那套，也真能搞出点动静。']
+  ]
+};
+
+// 组装 108 将
+const CHARS = [];
+Object.keys(ROSTER).forEach(function(gid){
+  ROSTER[gid].forEach(function(row, i){
+    CHARS.push({
+      name: row[0], nick: row[1], star: row[2], group: gid,
+      x: i % 3, y: Math.floor(i / 3), line: row[3]
+    });
+  });
+});
+
+// 15 道题 · 每个选项给主原型 +3、副原型 +1，并投内外向(x)与激进程度(y)
+const QUESTIONS = [
+  { q:'凌晨两点，朋友打电话说「出事了」。你的第一反应是——', o:[
+    { t:'先别挂，把人在哪、什么情况说清楚，我马上到。', a:'g1', w:3, s:'g3', x:2, y:2 },
+    { t:'别急，先把手上的事按轻重排一下，我们分两步走。', a:'g2', w:3, s:'g8', x:-1, y:-2 },
+    { t:'等着，我打车过来了——你别自己先动手。', a:'g3', w:3, s:'g1', x:1, y:2 },
+    { t:'多大点事，出来喝一杯，喝完这事儿就有谱了。', a:'g4', w:3, s:'g6', x:2, y:-1 }
+  ]},
+  { q:'在团队里，你通常扮演的角色是——', o:[
+    { t:'关键时刻顶上去的那个，平时不吹。', a:'g5', w:3, s:'g3', x:0, y:0 },
+    { t:'跟着节奏走，谁需要补位我就补位。', a:'g6', w:3, s:'g12', x:-2, y:-1 },
+    { t:'大家看不见我在干什么，但事情总在推进。', a:'g7', w:3, s:'g2', x:-2, y:0 },
+    { t:'定规矩、盯流程，最后把关的那个人。', a:'g8', w:3, s:'g7', x:1, y:-1 }
+  ]},
+  { q:'遇到明显不公平的事，你会——', o:[
+    { t:'记在心里，慢慢找机会，一次算清。', a:'g9', w:3, s:'g7', x:-2, y:1 },
+    { t:'当场掀桌，或者干脆走人，不陪着演。', a:'g10', w:3, s:'g3', x:2, y:2 },
+    { t:'先护住身边的人，再私下找人说话。', a:'g11', w:3, s:'g1', x:0, y:0 },
+    { t:'不当面撕破，换个更省力的方式把事办成。', a:'g12', w:3, s:'g2', x:1, y:-1 }
+  ]},
+  { q:'你怎么看「规矩」这两个字？', o:[
+    { t:'规矩是给关系兜底的，人情永远更靠前。', a:'g1', w:3, s:'g11', x:2, y:1 },
+    { t:'规矩我要先吃透，吃透了才谈服不服。', a:'g5', w:3, s:'g8', x:0, y:0 },
+    { t:'不服，但也不会当面顶，我照自己的路走。', a:'g9', w:3, s:'g10', x:-2, y:1 },
+    { t:'规矩是工具，能绕就绕，能改就改。', a:'g2', w:3, s:'g12', x:1, y:-1 }
+  ]},
+  { q:'给你完整的一天，谁也别管你，你会——', o:[
+    { t:'去球场或健身房，把电量放干净。', a:'g3', w:3, s:'g5', x:2, y:1 },
+    { t:'出门溜达，走哪算哪，风一吹就舒服了。', a:'g6', w:3, s:'g4', x:-1, y:0 },
+    { t:'一个人待着最舒服，谁也别来找我。', a:'g10', w:3, s:'g9', x:-2, y:-1 },
+    { t:'做顿饭、收拾屋子，把生活弄利索。', a:'g11', w:3, s:'g8', x:0, y:0 }
+  ]},
+  { q:'被人误解了，你的做法是——', o:[
+    { t:'懒得解释，喝酒去，懂我的人不用我说。', a:'g4', w:3, s:'g6', x:2, y:0 },
+    { t:'先记住是谁说的，时间会替我把话说清。', a:'g7', w:3, s:'g9', x:-2, y:1 },
+    { t:'找个场合把话圆回来，误会不解开太亏。', a:'g12', w:3, s:'g11', x:0, y:0 },
+    { t:'拿出证据，摆事实，一条一条对清楚。', a:'g8', w:3, s:'g2', x:1, y:-2 }
+  ]},
+  { q:'关于钱，你的真实态度是——', o:[
+    { t:'钱是给朋友用的，花出去不心疼。', a:'g1', w:3, s:'g11', x:1, y:1 },
+    { t:'够花就行，钱多钱少我都能过得开心。', a:'g6', w:3, s:'g4', x:-1, y:-1 },
+    { t:'该花花该赚赚，我喜欢痛快地赢。', a:'g3', w:3, s:'g5', x:2, y:2 },
+    { t:'自己挣自己花，账本干净，谁也不欠。', a:'g10', w:3, s:'g9', x:-2, y:0 }
+  ]},
+  { q:'一场你很想赢的竞争摆在面前，你靠什么——', o:[
+    { t:'先摸清对手的底，胜负在开局前就定了。', a:'g2', w:3, s:'g7', x:-1, y:-1 },
+    { t:'正面对上，靠实力说话，我不怕比。', a:'g5', w:3, s:'g3', x:2, y:2 },
+    { t:'不站到台前，赢了也不必让人知道是我。', a:'g7', w:3, s:'g2', x:-2, y:0 },
+    { t:'绕开正面，用巧劲让对方自己放弃。', a:'g12', w:3, s:'g6', x:1, y:1 }
+  ]},
+  { q:'一段重要的关系结束了，你——', o:[
+    { t:'难过三天，第四天照样上桌喝酒。', a:'g4', w:3, s:'g6', x:2, y:-1 },
+    { t:'把账算清、把话说明，然后彻底结束。', a:'g8', w:3, s:'g5', x:0, y:-2 },
+    { t:'表面翻篇了，心里那页一直没合上。', a:'g9', w:3, s:'g7', x:-2, y:1 },
+    { t:'舍不得，但会主动去把关系圆回来。', a:'g11', w:3, s:'g1', x:1, y:0 }
+  ]},
+  { q:'目标被挡住了，你第一件事是——', o:[
+    { t:'先找人帮忙，人多力量大。', a:'g1', w:3, s:'g11', x:1, y:0 },
+    { t:'硬顶上去，撞开一条路再说。', a:'g3', w:3, s:'g10', x:2, y:2 },
+    { t:'回去练，练到这件事对我不是问题。', a:'g5', w:3, s:'g9', x:0, y:-1 },
+    { t:'不喊不叫，一个人跟它耗到底。', a:'g9', w:3, s:'g10', x:-2, y:2 }
+  ]},
+  { q:'朋友告诉了你一个不能外传的秘密，你会——', o:[
+    { t:'知道得越少越安全，但该知道的必须知道。', a:'g2', w:3, s:'g7', x:-1, y:-2 },
+    { t:'能说就说，憋着太难受了。', a:'g4', w:3, s:'g3', x:2, y:1 },
+    { t:'听完就忘，风一吹谁也不记得。', a:'g6', w:3, s:'g12', x:-1, y:0 },
+    { t:'烂在肚子里，一辈子都不提。', a:'g10', w:3, s:'g9', x:-2, y:1 }
+  ]},
+  { q:'一屋子人推杯换盏，你在干什么——', o:[
+    { t:'找个角落观察，谁跟谁是一路的，一眼看清。', a:'g7', w:3, s:'g2', x:-2, y:-1 },
+    { t:'看流程看安排，谁负责什么得清清楚楚。', a:'g8', w:3, s:'g11', x:0, y:-2 },
+    { t:'招呼人、递酒、管吃管喝，忙得最开心。', a:'g11', w:3, s:'g1', x:2, y:1 },
+    { t:'跟谁都能聊两句，散场时人人记得你。', a:'g12', w:3, s:'g4', x:1, y:0 }
+  ]},
+  { q:'你答应别人的事，通常怎么办——', o:[
+    { t:'答应了就是欠下了，砸锅卖铁也得办。', a:'g1', w:3, s:'g8', x:-1, y:1 },
+    { t:'能办就办，办不到提前说，不硬撑。', a:'g6', w:3, s:'g12', x:0, y:-1 },
+    { t:'按约定办，一板一眼，出了问题我担责。', a:'g8', w:3, s:'g5', x:1, y:-2 },
+    { t:'答应的事动手比嘴快，先干起来再说。', a:'g3', w:3, s:'g5', x:2, y:2 }
+  ]},
+  { q:'你心里最深的恐惧是——', o:[
+    { t:'怕自己不行，怕被人看轻。', a:'g5', w:3, s:'g3', x:1, y:1 },
+    { t:'怕努力了还是没用，怕命早就写好了。', a:'g9', w:3, s:'g7', x:-2, y:1 },
+    { t:'怕被人管、被人安排，怕没有退路。', a:'g10', w:3, s:'g6', x:-1, y:2 },
+    { t:'怕尴尬、怕场面失控、怕下不台。', a:'g12', w:3, s:'g11', x:2, y:-1 }
+  ]},
+  { q:'梁山来信：上山，还是留下？', o:[
+    { t:'先问清规矩、粮草、后路，再决定上不上山。', a:'g2', w:3, s:'g8', x:0, y:-2 },
+    { t:'有酒有肉有兄弟，去！', a:'g4', w:3, s:'g1', x:2, y:2 },
+    { t:'不急着露脸，先做几件事给他们看。', a:'g7', w:3, s:'g5', x:-2, y:0 },
+    { t:'哪儿能安身就去哪儿，日子过好比名号重要。', a:'g11', w:3, s:'g6', x:1, y:-1 }
+  ]}
+];
+
+
+/* ===== 卡牌风 · 漫画立绘（纯 SVG） ===== */
+const GOLD = '#c9a227';
+const GOLD2 = '#e8cd7d';
+const INK  = '#0e0c0b';
+const RIM  = '#f2e6cd';
+
+const FIG_CFG = {
+  g1:  { bg1:'#2f5b57', bg2:'#10201f', robe:'#2c2620', robe2:'#3d352b', cloak:'#1a1714',
+         hair:'#151210', skin:'#f2d6b2', accent:'#c9a227',
+         motif:'lantern', prop:'jar', hat:'none', beard:'short', eye:'calm', mouth:'smile', seal:'义', hairStyle:'bun' },
+  g2:  { bg1:'#2a4258', bg2:'#0d1620', robe:'#1f2b36', robe2:'#2f4354', cloak:'#131a22',
+         hair:'#16161a', skin:'#f0d2ae', accent:'#c9a227',
+         motif:'stars', prop:'fan', hat:'scarf', beard:'long', eye:'narrow', mouth:'flat', seal:'智', hairStyle:'bun' },
+  g3:  { bg1:'#6b2a1c', bg2:'#200c09', robe:'#4a1d15', robe2:'#6b2a1d', cloak:'#2a0f0b',
+         hair:'#100b09', skin:'#eecd9f', accent:'#d4a03a',
+         motif:'flame', prop:'spear', hat:'helm', beard:'full', eye:'angry', mouth:'shout', seal:'勇', hairStyle:'bun' },
+  g4:  { bg1:'#57401a', bg2:'#1c1308', robe:'#5c3d1c', robe2:'#7d5628', cloak:'#2a1c0d',
+         hair:'#14100c', skin:'#f0d0a6', accent:'#d9ab48',
+         motif:'embers', prop:'bowl', hat:'monk', beard:'big', eye:'laugh', mouth:'grin', seal:'快', hairStyle:'shaved' },
+  g5:  { bg1:'#343c44', bg2:'#101418', robe:'#b9b0a0', robe2:'#8d8477', cloak:'#1d2227',
+         hair:'#141013', skin:'#f7dfbd', accent:'#c9a227',
+         motif:'moon', prop:'bow', hat:'silver', beard:'none', eye:'cold', mouth:'flat', seal:'绝' },
+  g6:  { bg1:'#1c545f', bg2:'#081a1f', robe:'#193038', robe2:'#2a5361', cloak:'#0e2026',
+         hair:'#121619', skin:'#f0d0a8', accent:'#d9ab48',
+         motif:'wave', prop:'pole', hat:'straw', beard:'none', eye:'bright', mouth:'smile', seal:'浪' },
+  g7:  { bg1:'#2b283f', bg2:'#0c0b14', robe:'#141319', robe2:'#22212c', cloak:'#0c0b10',
+         hair:'#0e0d12', skin:'#e6cbac', accent:'#b99a3c',
+         motif:'stars', prop:'hook', hat:'straw', beard:'stub', eye:'shadow', mouth:'flat', seal:'隐' },
+  g8:  { bg1:'#2e343a', bg2:'#0c0f12', robe:'#272c32', robe2:'#3b444d', cloak:'#14181c',
+         hair:'#111114', skin:'#efd2ad', accent:'#b9bec5',
+         motif:'iron', prop:'blade', hat:'iron', beard:'short', eye:'stern', mouth:'flat', seal:'律' },
+  g9:  { bg1:'#2f343f', bg2:'#0b0d12', robe:'#1e2129', robe2:'#333845', cloak:'#10131a',
+         hair:'#101015', skin:'#e6c9a9', accent:'#a9a27a',
+         motif:'snow', prop:'none', hat:'none', beard:'thin', eye:'down', mouth:'sad', seal:'执', hairStyle:'loose' },
+  g10: { bg1:'#22323c', bg2:'#080f13', robe:'#151a1f', robe2:'#252d35', cloak:'#0b0f12',
+         hair:'#0d0d10', skin:'#ecd0aa', accent:'#b99a3c',
+         motif:'rain', prop:'saber', hat:'straw', beard:'stub', eye:'pierce', mouth:'flat', seal:'孤' },
+  g11: { bg1:'#5a341c', bg2:'#1b0f08', robe:'#54351f', robe2:'#7a5231', cloak:'#291708',
+         hair:'#170f0a', skin:'#f6daba', accent:'#d9ab48',
+         motif:'steam', prop:'basket', hat:'cloth', beard:'none', eye:'warm', mouth:'smile', seal:'家', hairStyle:'bun' },
+  g12: { bg1:'#3d2749', bg2:'#120a18', robe:'#232c33', robe2:'#39454f', cloak:'#141820',
+         hair:'#131019', skin:'#f6dcbb', accent:'#c9a227',
+         motif:'tavern', prop:'foldingFan', hat:'none', beard:'none', eye:'fox', mouth:'smirk', seal:'巧' }
+};
+
+/* ---------- 眼睛 ---------- */
+function eyes(cx, cy, type, dark){
+  const lash = dark || '#0e0c0b';
+  const one = (x, d) => {
+    const scl = '<path d="M'+(x-13)+','+(cy+1)+' C'+(x-7)+','+(cy-6)+' '+(x+7)+','+(cy-6)+' '+(x+13)+','+(cy+1)+' C'+(x+7)+','+(cy+5)+' '+(x-7)+','+(cy+5)+' '+(x-13)+','+(cy+1)+' Z" fill="#f2e8d8"/>';
+    const lid = '<path d="M'+(x-14)+','+(cy+1)+' C'+(x-8)+','+(cy-9)+' '+(x+8)+','+(cy-9)+' '+(x+14)+','+(cy+1)+'" fill="none" stroke="'+lash+'" stroke-width="3.4" stroke-linecap="round"/>';
+    const iris = '<ellipse cx="'+(x+d*1.5)+'" cy="'+(cy+1.2)+'" rx="3.4" ry="4" fill="#161311"/><circle cx="'+(x-1+d)+'" cy="'+(cy-1.4)+'" r="1.7" fill="#fff" opacity="0.95"/>';
+    switch(type){
+      case 'calm':   return scl+lid+iris;
+      case 'narrow': return '<path d="M'+(x-15)+','+(cy)+' C'+(x-7)+','+(cy-6)+' '+(x+7)+','+(cy-6)+' '+(x+15)+','+(cy-1)+'" fill="none" stroke="'+lash+'" stroke-width="3.6" stroke-linecap="round"/>'
+                        + '<ellipse cx="'+(x+d)+'" cy="'+(cy+2.4)+'" rx="3.2" ry="2.6" fill="#161311"/><circle cx="'+(x-0.8+d)+'" cy="'+(cy+1.4)+'" r="1" fill="#fff" opacity="0.85"/>'
+;
+      case 'angry':  return scl+iris
+                        + '<path d="M'+(x-15*d)+','+(cy-10)+' L'+(x+14*d)+','+(cy+2)+'" fill="none" stroke="'+lash+'" stroke-width="4.4" stroke-linecap="round"/>'
+                        + '<path d="M'+(x-13)+','+(cy+6)+' C'+(x-4)+','+(cy+9)+' '+(x+5)+','+(cy+8)+' '+(x+13)+','+(cy+5)+'" fill="none" stroke="'+lash+'" stroke-width="1.4" opacity=".55"/>';
+      case 'laugh':  return '<path d="M'+(x-15)+','+(cy+4)+' C'+(x-7)+','+(cy-9)+' '+(x+7)+','+(cy-9)+' '+(x+15)+','+(cy+4)+'" fill="none" stroke="'+lash+'" stroke-width="3.8" stroke-linecap="round"/>'
+                        + '<path d="M'+(x-12)+','+(cy+6)+' C'+(x-4)+','+(cy+10)+' '+(x+4)+','+(cy+10)+' '+(x+12)+','+(cy+6)+'" fill="none" stroke="'+lash+'" stroke-width="1.6" opacity=".5"/>';
+      case 'cold':   return '<path d="M'+(x-15)+','+(cy+1)+' C'+(x-7)+','+(cy-7)+' '+(x+7)+','+(cy-7)+' '+(x+15)+','+(cy-1)+' C'+(x+7)+','+(cy+4)+' '+(x-7)+','+(cy+4)+' '+(x-15)+','+(cy+1)+' Z" fill="#f2e8d8"/>'
+                        + '<path d="M'+(x-15)+','+(cy+1)+' C'+(x-7)+','+(cy-8)+' '+(x+7)+','+(cy-8)+' '+(x+15)+','+(cy-1)+'" fill="none" stroke="'+lash+'" stroke-width="3.6" stroke-linecap="round"/>'
+                        + '<ellipse cx="'+(x+d)+'" cy="'+(cy+1)+'" rx="3" ry="3.4" fill="#161311"/><circle cx="'+(x-0.8+d)+'" cy="'+(cy-0.6)+'" r="1.1" fill="#fff" opacity="0.9"/>';
+      case 'bright': return scl+lid
+                        + '<ellipse cx="'+(x+d*1.5)+'" cy="'+(cy+1)+'" rx="3.8" ry="4.2" fill="#161311"/><circle cx="'+(x-1.6)+'" cy="'+(cy-1.6)+'" r="1.9" fill="#fff" opacity="0.95"/>';
+      case 'shadow': return '<path d="M'+(x-15)+','+(cy-2)+' C'+(x-7)+','+(cy-9)+' '+(x+7)+','+(cy-9)+' '+(x+15)+','+(cy-1)+' C'+(x+7)+','+(cy+8)+' '+(x-7)+','+(cy+8)+' '+(x-15)+','+(cy-2)+' Z" fill="#100e0d"/>'
+                        + '<circle cx="'+(x-2*d)+'" cy="'+(cy-1)+'" r="1.5" fill="#f7efe2" opacity="0.8"/>';
+      case 'down':   return '<path d="M'+(x-14)+','+(cy-1)+' C'+(x-7)+','+(cy-7)+' '+(x+7)+','+(cy-7)+' '+(x+14)+','+cy+'" fill="none" stroke="'+lash+'" stroke-width="3.2" stroke-linecap="round"/>'
+                        + '<path d="M'+(x-12)+','+(cy+3)+' C'+(x-5)+','+(cy+7)+' '+(x+5)+','+(cy+7)+' '+(x+12)+','+(cy+3)+'" fill="none" stroke="'+lash+'" stroke-width="1.8" opacity=".6"/>'
+                        + '<path d="M'+(x-10)+','+(cy-11)+' C'+(x-2)+','+(cy-14)+' '+(x+6)+','+(cy-13)+' '+(x+11)+','+(cy-9)+'" fill="none" stroke="'+lash+'" stroke-width="1.4" opacity=".45"/>';
+      case 'pierce': return scl+iris
+                        + '<path d="M'+(x-15*d)+','+(cy-8)+' L'+(x+14*d)+','+(cy+3)+'" fill="none" stroke="'+lash+'" stroke-width="3.8" stroke-linecap="round"/>';
+      case 'stern':  return '<path d="M'+(x-15)+','+(cy-2)+' L'+(x+15)+','+(cy-5)+'" fill="none" stroke="'+lash+'" stroke-width="4" stroke-linecap="round"/>'
+                        + '<ellipse cx="'+(x+d)+'" cy="'+(cy+1.5)+'" rx="5" ry="2.6" fill="#161311"/><circle cx="'+(x-1.4+d)+'" cy="'+(cy+0.6)+'" r="1" fill="#fff" opacity="0.8"/>';
+      case 'warm':   return scl+lid
+                        + '<ellipse cx="'+(x+d*1.4)+'" cy="'+(cy+1.5)+'" rx="3.6" ry="3.9" fill="#161311"/><circle cx="'+(x-1.6)+'" cy="'+(cy-0.8)+'" r="1.8" fill="#fff" opacity="0.95"/>';
+      case 'fox':    return '<path d="M'+(x-15)+','+(cy+1)+' C'+(x-7)+','+(cy-9)+' '+(x+8)+','+(cy-9)+' '+(x+16)+','+(cy-5)+'" fill="none" stroke="'+lash+'" stroke-width="3.2" stroke-linecap="round"/>'
+                        + '<path d="M'+(x-12)+','+(cy+2)+' C'+(x-4)+','+(cy+7)+' '+(x+6)+','+(cy+6)+' '+(x+12)+','+(cy+1)+'" fill="none" stroke="'+lash+'" stroke-width="1.6" opacity=".55"/>'
+                        + '<ellipse cx="'+(x+d)+'" cy="'+(cy+1)+'" rx="3.4" ry="2.6" fill="#161311"/>';
+      default: return '';
+    }
+  };
+  return one(cx-19, -1) + one(cx+19, 1);
+}
+
+function mouth(type, cx, cy){
+  switch(type){
+    case 'smile': return '<path d="M'+(cx-9)+','+cy+' C'+(cx-4)+','+(cy+6)+' '+(cx+4)+','+(cy+6)+' '+(cx+9)+','+cy+'" fill="none" stroke="#241a15" stroke-width="2.6" stroke-linecap="round"/>';
+    case 'flat':  return '<path d="M'+(cx-7)+','+cy+' L'+(cx+7)+','+cy+'" fill="none" stroke="#241a15" stroke-width="2.3" stroke-linecap="round"/>';
+    case 'grin':  return '<path d="M'+(cx-11)+','+(cy-3)+' C'+(cx-5)+','+(cy+10)+' '+(cx+5)+','+(cy+10)+' '+(cx+11)+','+(cy-3)+' Z" fill="#5c1714" stroke="#241a15" stroke-width="2" stroke-linejoin="round"/><path d="M'+(cx-11)+','+(cy-2.4)+' C'+(cx-4)+','+(cy+2)+' '+(cx+4)+','+(cy+2)+' '+(cx+11)+','+(cy-2.4)+'" fill="#f7efe2"/>';
+    case 'shout': return '<path d="M'+(cx-10)+','+(cy-2)+' C'+(cx-4)+','+(cy+11)+' '+(cx+4)+','+(cy+11)+' '+(cx+10)+','+(cy-2)+' Z" fill="#2a0e0c" stroke="#241a15" stroke-width="2"/>';
+    case 'sad':   return '<path d="M'+(cx-9)+','+(cy+2)+' C'+(cx-4)+','+(cy-4)+' '+(cx+4)+','+(cy-4)+' '+(cx+9)+','+(cy+2)+'" fill="none" stroke="#241a15" stroke-width="2.2" stroke-linecap="round"/>';
+    case 'smirk': return '<path d="M'+(cx-9)+','+(cy+1)+' C'+(cx-2)+','+(cy+6)+' '+(cx+5)+','+(cy+4)+' '+(cx+10)+','+(cy-4)+'" fill="none" stroke="#241a15" stroke-width="2.6" stroke-linecap="round"/>';
+    default: return '';
+  }
+}
+
+/* ---------- 胡须 ---------- */
+function facialHair(type, cx, cy, color){
+  const jaw = 'M'+(cx-38)+','+(cy-16)+' C'+(cx-36)+','+(cy+18)+' '+(cx-18)+','+(cy+36)+' '+cx+','+(cy+38)+' C'+(cx+18)+','+(cy+36)+' '+(cx+36)+','+(cy+18)+' '+(cx+38)+','+(cy-16);
+  const mous = '<path d="M'+(cx-12)+','+(cy+7)+' C'+(cx-6)+','+(cy+3)+' '+(cx-2)+','+(cy+4)+' '+cx+','+(cy+7)+' C'+(cx+2)+','+(cy+4)+' '+(cx+6)+','+(cy+3)+' '+(cx+12)+','+(cy+7)+'" fill="none" stroke="'+color+'" stroke-width="3" stroke-linecap="round" opacity="0.9"/>';
+  switch(type){
+    case 'short': return '<path d="'+jaw+'" fill="none" stroke="'+color+'" stroke-width="7" stroke-linecap="round" opacity="0.5"/>';
+    case 'stub':  return '<path d="'+jaw+'" fill="none" stroke="'+color+'" stroke-width="4" stroke-linecap="round" opacity="0.32" stroke-dasharray="3 4"/>';
+    case 'full':  return '<path d="'+jaw+'" fill="none" stroke="'+color+'" stroke-width="14" stroke-linecap="round" opacity="0.62"/>' + mous;
+    case 'big':   return '<path d="'+jaw+'" fill="none" stroke="'+color+'" stroke-width="18" stroke-linecap="round" opacity="0.66"/>' + mous;
+    case 'long':  return '<path d="'+jaw+'" fill="none" stroke="'+color+'" stroke-width="11" stroke-linecap="round" opacity="0.55"/>'
+                        + '<path d="M'+(cx-14)+','+(cy+34)+' C'+(cx-18)+','+(cy+56)+' '+(cx-10)+','+(cy+70)+' '+cx+','+(cy+74)
+                        + ' C'+(cx+10)+','+(cy+70)+' '+(cx+18)+','+(cy+56)+' '+(cx+14)+','+(cy+34)+'" fill="none" stroke="'+color+'" stroke-width="9" stroke-linecap="round" opacity="0.45"/>' + mous;
+    case 'thin':  return '<path d="M'+(cx-24)+','+(cy+20)+' C'+(cx-12)+','+(cy+32)+' '+(cx+12)+','+(cy+32)+' '+(cx+24)+','+(cy+20)+'" fill="none" stroke="'+color+'" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>';
+    default: return '';
+  }
+}
+
+/* ---------- 头饰 ---------- */
+function headgear(type, c){
+  const dark = '#0f0d0c';
+  switch(type){
+    case 'scarf': return ''
+      + '<path d="M96,116 C100,76 124,54 150,54 C176,54 200,76 204,116 L204,90 C196,66 176,50 150,50 C124,50 104,66 96,90 Z" fill="#1b2530" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M150,52 L150,24 L170,42 Z" fill="' + c.accent + '" stroke="' + dark + '" stroke-width="1.4" stroke-linejoin="round"/>'
+      + '<path d="M108,98 C126,84 174,84 192,98" fill="none" stroke="' + c.accent + '" stroke-width="1.4" opacity="0.6"/>';
+    case 'helm': return ''
+      + '<path d="M94,120 C94,68 120,42 150,42 C180,42 206,68 206,120 L206,98 C198,72 178,56 150,56 C122,56 102,72 94,98 Z" fill="#4a2c1d" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M150,44 C150,18 162,6 180,0 C168,18 170,30 178,44 Z" fill="' + c.accent + '" stroke="' + dark + '" stroke-width="1.4" stroke-linejoin="round"/>'
+      + '<path d="M118,112 L150,94 L182,112 L182,124 L150,106 L118,124 Z" fill="' + c.accent + '" stroke="' + dark + '" stroke-width="1.2"/>';
+    case 'silver': return ''
+      + '<path d="M96,118 C96,70 122,44 150,44 C178,44 204,70 204,118 L204,98 C196,74 176,56 150,56 C124,56 104,74 96,98 Z" fill="#aeb4bb" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M150,44 L150,14 L168,32 Z" fill="' + c.accent + '" stroke="' + dark + '" stroke-width="1.4" stroke-linejoin="round"/>'
+      + '<path d="M98,114 L150,96 L202,114 L202,124 L150,106 L98,124 Z" fill="#818890" stroke="' + dark + '" stroke-width="1.2"/>';
+    case 'straw': return ''
+      + '<path d="M62,128 C70,80 108,52 150,52 C192,52 230,80 238,128 C210,116 180,110 150,110 C120,110 90,116 62,128 Z" fill="#a8874a" stroke="' + dark + '" stroke-width="2.2"/>'
+      + '<path d="M62,128 C92,142 120,148 150,148 C180,148 208,142 238,128 C206,154 94,154 62,128 Z" fill="#7d6231" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M74,122 C108,96 192,96 226,122" fill="none" stroke="#5d4622" stroke-width="1.6" opacity="0.7"/>';
+    case 'monk': return ''
+      + '<circle cx="128" cy="82" r="3.2" fill="#8a4a3a"/><circle cx="150" cy="76" r="3.2" fill="#8a4a3a"/><circle cx="172" cy="82" r="3.2" fill="#8a4a3a"/>'
+      + '<path d="M104,128 C108,96 126,76 150,76 C174,76 192,96 196,128 C188,112 170,100 150,100 C130,100 112,112 104,128 Z" fill="#c0a984" opacity="0.45"/>';
+    case 'iron': return ''
+      + '<path d="M96,118 C96,70 122,44 150,44 C178,44 204,70 204,118 L204,98 C196,74 176,56 150,56 C124,56 104,74 96,98 Z" fill="#2f343a" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M150,44 L150,20" stroke="#1a1e22" stroke-width="6" stroke-linecap="round"/>'
+      + '<path d="M116,112 L150,94 L184,112 L184,124 L150,106 L116,124 Z" fill="#4d545c" stroke="' + dark + '" stroke-width="1.2"/>';
+    case 'cloth': return ''
+      + '<path d="M98,116 C102,76 122,54 150,54 C178,54 198,76 202,116 L202,90 C194,66 176,50 150,50 C124,50 106,66 98,90 Z" fill="#a8492f" stroke="' + dark + '" stroke-width="2"/>'
+      + '<path d="M198,106 C218,102 230,112 234,128 C218,120 208,122 200,130 Z" fill="#84341f" stroke="' + dark + '" stroke-width="1.4"/>';
+    default: return '';
+  }
+}
+
+/* ---------- 卡面纹样 ---------- */
+function motifLayer(type, c){
+  const g = 'stroke="' + c.accent + '" fill="none"';
+  const dots = (n, fn) => { let s=''; for(let i=0;i<n;i++) s+=fn(i); return s; };
+  switch(type){
+    case 'lantern': return ''
+      + '<path d="M40,54 L74,54" stroke="' + c.accent + '" stroke-width="1.2" opacity="0.6"/>'
+      + '<ellipse cx="57" cy="88" rx="15" ry="20" fill="#c8422f" stroke="#7a2418" stroke-width="1.2" opacity="0.9"/>'
+      + '<rect x="49" y="66" width="16" height="4" rx="1" fill="#8a6a3a"/><rect x="49" y="106" width="16" height="4" rx="1" fill="#8a6a3a"/>'
+      + '<circle cx="57" cy="88" r="46" fill="#e8b04a" opacity="0.07"/>';
+    case 'stars': return ''
+      + dots(12, i => { const x=40+((i*67)%220), y=70+((i*53)%280), r=0.8+((i*7)%5)/2;
+          return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="' + c.accent + '" opacity="'+(0.2+((i%4)*0.14))+'"/>'; })
+      + '<path d="M150,300 L154,312 L166,316 L154,320 L150,332 L146,320 L134,316 L146,312 Z" fill="' + c.accent + '" opacity="0.5"/>';
+    case 'flame': return ''
+      + '<path d="M14,384 C46,318 40,280 74,250 C70,300 96,312 100,272 C118,312 106,352 134,384 Z" fill="#c4512a" opacity="0.42"/>'
+      + '<path d="M44,384 C66,330 62,300 86,282 C86,318 104,328 108,302 C120,334 112,362 130,384 Z" fill="#e8894a" opacity="0.35"/>';
+    case 'embers': return ''
+      + dots(16, i => { const x=24+((i*47)%252), y=64+((i*83)%300), r=1+((i*5)%3);
+          return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c.accent+'" opacity="'+(0.16+((i%4)*0.12))+'"/>'; });
+    case 'moon': return ''
+      + '<circle cx="228" cy="92" r="34" fill="#f6ead0" opacity="0.14"/>'
+      + '<circle cx="230" cy="88" r="28" fill="none" stroke="#efe1c6" stroke-width="0.9" opacity="0.3"/>';
+    case 'wave': return ''
+      + '<path d="M10,330 C46,308 76,348 116,328 C158,308 184,344 232,320 C258,308 276,316 292,310" ' + g + ' stroke-width="2.4" opacity="0.5"/>'
+      + '<path d="M10,354 C46,332 76,372 116,352 C158,332 184,368 232,344 C258,332 276,340 292,334" ' + g + ' stroke-width="1.6" opacity="0.3"/>';
+    case 'iron': return ''
+      + dots(6, i => '<path d="M'+(6+i*52)+',384 L'+(34+i*52)+',250" stroke="' + c.accent + '" stroke-width="1" opacity="0.18"/>');
+    case 'snow': return ''
+      + dots(40, i => { const x=16+((i*53)%268), y=56+((i*89)%320), r=0.8+((i*5)%4)/2.4;
+          return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#fdfbf4" opacity="'+(0.25+((i%3)*0.18))+'"/>'; });
+    case 'rain': return ''
+      + dots(16, i => '<path d="M'+(12+i*18)+','+(60+((i*37)%120))+' L'+(-4+i*18)+','+(150+((i*37)%120))+'" stroke="#8fa0ad" stroke-width="1.2" opacity="'+(0.14+(i%3)*0.08)+'"/>');
+    case 'steam': return ''
+      + '<path d="M64,120 C44,92 78,76 62,48" stroke="#e8d8ba" stroke-width="5" opacity="0.18" fill="none" stroke-linecap="round"/>'
+      + '<path d="M238,140 C220,112 250,96 236,70" stroke="#e8d8ba" stroke-width="5" opacity="0.14" fill="none" stroke-linecap="round"/>';
+    case 'tavern': return ''
+      + '<ellipse cx="54" cy="86" rx="14" ry="18" fill="#c8422f" opacity="0.8"/>'
+      + '<ellipse cx="252" cy="74" rx="11" ry="15" fill="#c8422f" opacity="0.6"/>'
+      + '<circle cx="54" cy="86" r="42" fill="#e8b04a" opacity="0.08"/>';
+    default: return '';
+  }
+}
+
+/* ---------- 道具 ---------- */
+function propLayer(type, c){
+  const dark = '#0e0c0b';
+  switch(type){
+    case 'jar': return ''
+      + '<g stroke="'+dark+'" stroke-width="2">'
+      + '<path d="M36,384 L36,336 C36,318 46,310 56,304 L56,292 L70,292 L70,304 C80,310 90,318 90,336 L90,384 Z" fill="#3d2f24"/>'
+      + '<ellipse cx="63" cy="294" rx="15" ry="5.5" fill="#5a4531"/>'
+      + '<rect x="48" y="316" width="34" height="15" rx="2" fill="' + c.accent + '"/></g>';
+    case 'fan': return ''
+      + '<g transform="translate(250 330) rotate(-10)" stroke="'+dark+'" stroke-width="1.7">'
+      + '<path d="M0,54 L0,-4" stroke-width="3"/>'
+      + '<path d="M0,-6 C-10,-24 -16,-40 -14,-56 C-6,-44 0,-26 0,-6 Z" fill="#efe4cc"/>'
+      + '<path d="M0,-6 C10,-24 16,-40 14,-56 C6,-44 0,-26 0,-6 Z" fill="#e3d7bd"/>'
+      + '<path d="M0,-4 C-22,-14 -34,-26 -40,-40 C-26,-34 -12,-20 0,-4 Z" fill="#efe4cc"/>'
+      + '<path d="M0,-4 C22,-14 34,-26 40,-40 C26,-34 12,-20 0,-4 Z" fill="#e3d7bd"/>'
+      + '<path d="M0,-2 C-32,-4 -48,-10 -56,-20 C-38,-16 -16,-8 0,-2 Z" fill="#efe4cc"/>'
+      + '<path d="M0,-2 C32,-4 48,-10 56,-20 C38,-16 16,-8 0,-2 Z" fill="#e3d7bd"/>'
+      + '</g>';
+    case 'spear': return ''
+      + '<path d="M264,384 L244,150" stroke="#2f2419" stroke-width="6.5" stroke-linecap="round"/>'
+      + '<path d="M244,150 L236,176 L262,124 Z" fill="#c7ccd2" stroke="'+dark+'" stroke-width="1.8" stroke-linejoin="round"/>'
+      + '<path d="M248,162 C240,180 237,196 240,208" fill="none" stroke="'+c.accent+'" stroke-width="4.2" stroke-linecap="round"/>';
+    case 'bowl': return ''
+      + '<g transform="translate(250 344)" stroke="'+dark+'" stroke-width="2">'
+      + '<path d="M-26,-11 C-26,14 26,14 26,-11 Z" fill="#cbbda4"/>'
+      + '<ellipse cx="0" cy="-11" rx="26" ry="6.5" fill="#efe4cc"/>'
+      + '<ellipse cx="0" cy="-11" rx="19" ry="4.4" fill="#a3541f"/></g>';
+    case 'bow': return ''
+      + '<g transform="translate(272 250)">'
+      + '<path d="M0,-78 C40,-44 40,44 0,78" fill="none" stroke="#5a2a24" stroke-width="6" stroke-linecap="round"/>'
+      + '<path d="M0,-78 L0,78" stroke="#d9d0bb" stroke-width="1.2" opacity="0.75"/></g>';
+    case 'pole': return ''
+      + '<path d="M262,384 L250,150" stroke="#5e452d" stroke-width="6.5" stroke-linecap="round"/>'
+      + '<path d="M252,196 C236,214 230,232 232,248" fill="none" stroke="#3f9aa4" stroke-width="3" opacity="0.45"/>';
+    case 'hook': return ''
+      + '<g transform="translate(266 150)">'
+      + '<path d="M0,-84 L0,36" stroke="#4b4b58" stroke-width="2"/>'
+      + '<path d="M0,36 C-18,36 -18,14 0,14 C18,14 18,46 0,46" fill="none" stroke="#6b7280" stroke-width="3.4" stroke-linecap="round"/></g>';
+    case 'blade': return ''
+      + '<g transform="translate(256 384) rotate(4)" stroke="'+dark+'" stroke-width="1.8">'
+      + '<path d="M0,0 L0,-116 C9,-140 26,-146 29,-132 L29,-116 L11,-106 L11,-24 Z" fill="#b6bcc2"/>'
+      + '<rect x="-8" y="-30" width="20" height="30" rx="3" fill="#3f3126"/></g>';
+    case 'saber': return ''
+      + '<g transform="translate(254 384) rotate(-5)" stroke="'+dark+'" stroke-width="1.8">'
+      + '<path d="M0,0 L0,-104 C4,-126 14,-132 18,-118 L16,-104 L8,-98 L8,-26 Z" fill="#aeb4bb"/>'
+      + '<rect x="-8" y="-30" width="22" height="30" rx="3" fill="#332f24"/></g>';
+    case 'basket': return ''
+      + '<g transform="translate(248 356)" stroke="'+dark+'" stroke-width="1.8">'
+      + '<path d="M-24,-14 C-24,18 24,18 24,-14 Z" fill="#b8955c"/>'
+      + '<path d="M-24,-14 C-22,-38 22,-38 24,-14" fill="none" stroke-width="2.2"/>'
+      + '<circle cx="-4" cy="-19" r="3.2" fill="#b83a24" stroke="none"/></g>';
+    case 'foldingFan': return ''
+      + '<g transform="translate(250 352) rotate(-12)" stroke="'+dark+'" stroke-width="1.8">'
+      + '<path d="M0,0 L-36,-68 C-15,-80 19,-79 40,-65 Z" fill="#e9dfc8"/>'
+      + '<path d="M0,0 L-31,-63 M0,0 L-12,-74 M0,0 L7,-78 M0,0 L26,-73 M0,0 L38,-65" stroke-width="1" opacity="0.7"/>'
+      + '<path d="M-23,-42 C-10,-50 10,-48 27,-40" stroke="'+c.accent+'" fill="none" stroke-width="1.8"/></g>';
+    default: return '';
+  }
+}
+
+/* ---------- 金线装饰 ---------- */
+function goldFrame(){
+  const g = 'stroke="' + GOLD + '" fill="none"';
+  const corner = (x, y, sx, sy) => '<g transform="translate(' + x + ',' + y + ') scale(' + sx + ',' + sy + ')" ' + g + ' stroke-width="1.6">'
+    + '<path d="M0,26 L0,0 L26,0"/>'
+    + '<path d="M6,24 L6,6 L24,6" stroke-width="0.9" opacity="0.75"/>'
+    + '<path d="M12,6 L12,12 L18,12" stroke-width="0.9" opacity="0.9"/>'
+    + '<circle cx="0" cy="0" r="2.4" fill="' + GOLD + '" stroke="none"/></g>';
+  return corner(10,10,1,1) + corner(290,10,-1,1) + corner(10,410,1,-1) + corner(290,410,-1,-1);
+}
+
+function starMap(cx, cy, r, color){
+  const g = 'stroke="' + color + '" fill="none"';
+  const star = (x, y, s) => '<path d="M' + x + ',' + (y-s) + ' L' + (x+s*0.28) + ',' + (y-s*0.28) + ' L' + (x+s) + ',' + y
+    + ' L' + (x+s*0.28) + ',' + (y+s*0.28) + ' L' + x + ',' + (y+s) + ' L' + (x-s*0.28) + ',' + (y+s*0.28)
+    + ' L' + (x-s) + ',' + y + ' L' + (x-s*0.28) + ',' + (y-s*0.28) + ' Z" fill="' + color + '" stroke="none" opacity="0.75"/>';
+  return '<g opacity="0.5">'
+    + '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" ' + g + ' stroke-width="0.8" stroke-dasharray="1.5 5"/>'
+    + '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r*0.74) + '" ' + g + ' stroke-width="0.6" opacity="0.7"/>'
+    + '<path d="M' + (cx-r) + ',' + cy + ' L' + (cx+r) + ',' + cy + '" ' + g + ' stroke-width="0.5" stroke-dasharray="2 6" opacity="0.6"/>'
+    + '<path d="M' + cx + ',' + (cy-r) + ' L' + cx + ',' + (cy+r) + '" ' + g + ' stroke-width="0.5" stroke-dasharray="2 6" opacity="0.6"/>'
+    + star(cx-58, cy-52, 5) + star(cx+62, cy-40, 4) + star(cx+52, cy+58, 4.5) + star(cx-64, cy+50, 3.6)
+    + '</g>';
+}
+
+/* ---------- 主绘制 ---------- */
+function figure(gid, ch){
+  const base = FIG_CFG[gid] || FIG_CFG.g1;
+  const starText = (ch && ch.star) ? ch.star : '星宿';
+  const nickText = (ch && ch.nick) ? ch.nick : '梁山好汉';
+  const tier = starText.charAt(0) === '天' ? '天罡' : '地煞';
+  const c = Object.assign({}, base, { starText: starText, nickText: nickText, tier: tier });
+  const uid = 'k' + gid;
+  const hs = c.hairStyle || 'short';
+  const hairColor = c.hair;
+
+  let hairExtra = '';
+  if (hs === 'bun'){
+    hairExtra = '<path d="M150,68 C141,68 136,75 136,82 C136,89 142,94 150,94 C158,94 164,89 164,82 C164,75 159,68 150,68 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="2"/>'
+      + '<rect x="137" y="74" width="26" height="5" rx="2.5" fill="' + c.accent + '" stroke="' + INK + '" stroke-width="1"/>';
+  } else if (hs === 'loose'){
+    hairExtra = '<path d="M96,150 C88,208 96,270 82,330 C108,318 118,256 120,196 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="2"/>'
+      + '<path d="M204,150 C212,208 204,270 218,330 C192,318 182,256 180,196 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="2"/>';
+  }
+  const hairBase = hs === 'shaved' ? '' :
+      '<ellipse cx="150" cy="148" rx="51" ry="54" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="2.2"/>';
+  const hairMain = hs === 'shaved' ? '' :
+      '<path d="M100,154 C102,118 122,96 150,96 C178,96 198,118 200,154 C190,136 176,126 160,124 C154,122 146,122 140,124 C124,126 110,136 100,154 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="2" stroke-linejoin="round"/>'
+    + '<path d="M101,150 C101,168 105,182 111,192 C113,178 111,162 109,150 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="1.8" stroke-linejoin="round"/>'
+    + '<path d="M199,150 C199,168 195,182 189,192 C187,178 189,162 191,150 Z" fill="' + hairColor + '" stroke="' + INK + '" stroke-width="1.8" stroke-linejoin="round"/>';
+
+  const FACE = 'M150,96 C124,96 108,117 108,148 C108,174 126,193 150,200 C174,193 192,174 192,148 C192,117 176,96 150,96 Z';
+  const BODY = 'M46,384 C52,314 80,252 116,230 L136,216 L150,254 L164,216 L184,230 C220,252 248,314 254,384 Z';
+
+  return `<svg class="fig" viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg` + uid + `" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1b1816"/><stop offset="55%" stop-color="#12100f"/><stop offset="100%" stop-color="#0a0908"/>
+    </linearGradient>
+    <radialGradient id="card` + uid + `" cx="50%" cy="34%" r="76%">
+      <stop offset="0%" stop-color="` + c.bg1 + `" stop-opacity="0.98"/>
+      <stop offset="62%" stop-color="` + c.bg2 + `" stop-opacity="0.99"/>
+      <stop offset="100%" stop-color="#080706"/>
+    </radialGradient>
+    <linearGradient id="gold` + uid + `" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecd48a"/><stop offset="45%" stop-color="#c9a227"/><stop offset="100%" stop-color="#8f6f18"/>
+    </linearGradient>
+    <radialGradient id="halo` + uid + `" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="` + c.bg1 + `" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="` + c.bg1 + `" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gr` + uid + `" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.10"/></feComponentTransfer>
+    </filter>
+    <clipPath id="clip` + uid + `"><rect x="14" y="52" width="272" height="332" rx="12"/></clipPath>
+    <clipPath id="all` + uid + `"><rect width="300" height="420"/></clipPath>
+  </defs>
+  <g clip-path="url(#all` + uid + `)">
+    <rect width="300" height="420" fill="url(#bg` + uid + `)"/>
+    <rect width="300" height="420" filter="url(#gr` + uid + `)" opacity="0.5"/>
+    ` + goldFrame() + `
+
+    <!-- 卡牌 -->
+    <rect x="14" y="52" width="272" height="332" rx="12" fill="url(#card` + uid + `)" stroke="url(#gold` + uid + `" stroke-width="2.6"/>
+    <rect x="20" y="58" width="260" height="320" rx="8" fill="none" stroke="` + GOLD + `" stroke-width="0.8" opacity="0.55"/>
+    <g clip-path="url(#clip` + uid + `)">
+      ` + motifLayer(c.motif, c) + `
+      ` + starMap(150, 176, 96, c.accent) + `
+
+
+      <ellipse cx="150" cy="270" rx="128" ry="150" fill="url(#halo` + uid + `" opacity="0.85"/>
+      <!-- 人物：外描边 + 立绘 -->
+      <g transform="translate(0,10)">
+        <path d="` + BODY + `" fill="none" stroke="` + RIM + `" stroke-width="7" opacity="0.5"/>
+        <path d="` + BODY + `" fill="` + c.robe + `" stroke="` + INK + `" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M86,290 L112,384 M104,272 L136,384 M196,274 L220,384" stroke="#000" stroke-width="1.6" opacity="0.16"/>
+        <path d="M120,300 C126,330 128,356 126,384" fill="none" stroke="#fff" stroke-width="1.3" opacity="0.07"/>
+        <path d="M178,300 C172,330 170,356 172,384" fill="none" stroke="#fff" stroke-width="1.3" opacity="0.07"/>
+        <path d="M150,266 C150,300 150,340 150,384" fill="none" stroke="#fff" stroke-width="1" opacity="0.05"/>
+        <path d="M116,232 L150,254 L184,232 L196,244 L150,278 L104,244 Z" fill="` + c.robe2 + `" stroke="` + INK + `" stroke-width="1.8"/>
+        <path d="M136,218 L150,254 L164,218 L172,224 L150,266 L128,224 Z" fill="#efe2c8" stroke="` + INK + `" stroke-width="1.6"/>
+        <path d="M116,230 C82,296 62,342 48,384 L100,384 C96,334 104,278 122,242 Z" fill="` + c.cloak + `" stroke="` + INK + `" stroke-width="2" opacity="0.96"/>
+        <path d="M184,230 C218,296 238,342 252,384 L200,384 C204,334 196,278 178,242 Z" fill="` + c.cloak + `" stroke="` + INK + `" stroke-width="2" opacity="0.96"/>
+        <path d="M140,232 C148,246 152,246 160,232" fill="none" stroke="` + c.accent + `" stroke-width="2" opacity="0.55"/>
+
+        <path d="M132,190 L132,222 C132,232 168,232 168,222 L168,190 Z" fill="` + c.skin + `" stroke="` + INK + `" stroke-width="1.8"/>
+        <path d="M132,206 C140,218 160,218 168,206 L168,222 C160,230 140,230 132,222 Z" fill="#000" opacity="0.18"/>
+
+        <path d="` + FACE + `" fill="none" stroke="` + RIM + `" stroke-width="4" opacity="0.3"/>
+        <path d="` + FACE + `" fill="` + c.skin + `" stroke="` + INK + `" stroke-width="2"/>
+
+
+
+        ` + facialHair(c.beard, 150, 172, hairColor) + `
+        ` + hairMain + `
+        ` + hairExtra + `
+        <path d="M118,122 C128,110 140,104 152,104" fill="none" stroke="#fff" stroke-width="1.3" opacity="0.12" stroke-linecap="round"/>
+        <path d="M180,120 C174,110 166,104 158,101" fill="none" stroke="#fff" stroke-width="1.1" opacity="0.09" stroke-linecap="round"/>
+        <path d="M148,146 C150,154 151,160 149,165" fill="none" stroke="` + INK + `" stroke-width="1.4" opacity="0.38" stroke-linecap="round"/>
+
+        <ellipse cx="120" cy="172" rx="14" ry="20" fill="#b07b45" opacity="0.06"/>
+        <ellipse cx="180" cy="172" rx="14" ry="20" fill="#b07b45" opacity="0.06"/>
+        <path d="M107,160 C111,176 120,190 133,198" fill="none" stroke="#000" stroke-width="5" opacity="0.07" stroke-linecap="round"/>
+        <path d="M193,160 C189,176 180,190 167,198" fill="none" stroke="#000" stroke-width="5" opacity="0.07" stroke-linecap="round"/>
+        <path d="M138,200 C144,205 156,205 162,200" fill="none" stroke="#000" stroke-width="2" opacity="0.08" stroke-linecap="round"/>
+        <path d="M119,135 C127,129 136,130 142,136" fill="none" stroke="` + hairColor + `" stroke-width="3.6" stroke-linecap="round"/>
+        <path d="M158,136 C164,130 173,129 181,135" fill="none" stroke="` + hairColor + `" stroke-width="3.6" stroke-linecap="round"/>
+        ` + eyes(150, 156, c.eye, INK) + `
+        ` + mouth(c.mouth, 150, 183) + `
+        <path d="M103,148 C98,147 95,153 97,160 C99,167 105,170 107,168" fill="` + c.skin + `" stroke="` + INK + `" stroke-width="1.4"/>
+        <path d="M197,148 C202,147 205,153 203,160 C201,167 195,170 193,168" fill="` + c.skin + `" stroke="` + INK + `" stroke-width="1.4"/>
+        ` + headgear(c.hat, c) + `
+      </g>
+      ` + propLayer(c.prop, c) + `
+      <rect x="14" y="52" width="272" height="332" rx="12" fill="none" stroke="#000" stroke-width="0.001"/>
+    </g>
+
+    <!-- 顶部铭牌 -->
+    <g>
+      <path d="M92,38 L208,38 L214,52 L208,66 L92,66 L86,52 Z" fill="url(#gold` + uid + `" stroke="#4a3a10" stroke-width="1"/>
+      <path d="M70,52 L84,48 L84,56 Z M230,52 L216,48 L216,56 Z" fill="` + GOLD + `" opacity="0.9"/>
+      <text x="150" y="58" text-anchor="middle" font-size="14" letter-spacing="3"
+            font-family="'Kaiti SC','STKaiti','KaiTi',serif" fill="#221a08">` + c.starText + `</text>
+    </g>
+
+    <!-- 右上角标 -->
+    <g>
+      <path d="M212,92 L282,92 L286,100 L282,108 L212,108 L208,100 Z" fill="#0d0b0a" stroke="` + GOLD + `" stroke-width="0.9" opacity="0.92"/>
+      <text x="247" y="104" text-anchor="middle" font-size="9.5" letter-spacing="2"
+            font-family="'Kaiti SC','STKaiti','KaiTi',serif" fill="` + GOLD2 + `">` + c.tier + `</text>
+    </g>
+
+    <!-- 印章 -->
+    <g opacity="0.92">
+      <rect x="26" y="86" width="22" height="22" rx="2" fill="#a82a20" stroke="#7a1b14" stroke-width="0.8"/>
+      <text x="37" y="102" text-anchor="middle" font-size="13" font-family="'Kaiti SC','STKaiti','KaiTi',serif" fill="#f7ecd6">` + c.seal + `</text>
+    </g>
+
+    <!-- 底部匾额 -->
+    <g>
+      <path d="M56,340 L244,340 L250,357 L244,374 L56,374 L50,357 Z" fill="#0d0b0a" stroke="` + GOLD + `" stroke-width="1.2" opacity="0.94"/>
+      <path d="M62,347 L238,347 M62,367 L238,367" stroke="` + GOLD + `" stroke-width="0.5" opacity="0.5"/>
+      <text x="150" y="364" text-anchor="middle" font-size="15" letter-spacing="6"
+            font-family="'Kaiti SC','STKaiti','KaiTi',serif" fill="` + GOLD2 + `">` + c.nickText + `</text>
+    </g>
+  </g>
+</svg>`;
+}
+
+
+/* ===== 交互逻辑 ===== */
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+
+const state = { i: 0, answers: [] };
+
+function startQuiz(){
+  state.i = 0; state.answers = [];
+  $('#cover').classList.add('hide');
+  $('#result').classList.add('hide');
+  $('#quiz').classList.remove('hide');
+  renderQuestion();
+  window.scrollTo({ top: 0, behavior: 'instant' in window ? 'auto' : 'auto' });
+}
+
+function renderQuestion(){
+  const q = QUESTIONS[state.i];
+  $('#qnum').textContent = String(state.i + 1).padStart(2, '0');
+  $('#qtotal').textContent = QUESTIONS.length;
+  $('#qbar').style.width = ((state.i) / QUESTIONS.length * 100) + '%';
+  $('#qtext').textContent = q.q;
+  const box = $('#opts');
+  box.innerHTML = '';
+  const keys = ['甲','乙','丙','丁'];
+  q.o.forEach((o, k) => {
+    const b = document.createElement('button');
+    b.className = 'opt';
+    if (state.answers[state.i] === k) b.classList.add('sel');
+    b.innerHTML = '<span class="k">' + keys[k] + '</span>' + o.t;
+    b.onclick = () => pick(k);
+    box.appendChild(b);
+  });
+  $('#backBtn').style.visibility = state.i === 0 ? 'hidden' : 'visible';
+  const stage = $('#qstage');
+  stage.classList.remove('qstage');
+  void stage.offsetWidth;
+  stage.classList.add('qstage');
+}
+
+function pick(k){
+  state.answers[state.i] = k;
+  const opts = $$('#opts .opt');
+  opts.forEach((el, idx) => el.classList.toggle('sel', idx === k));
+  setTimeout(() => {
+    if (state.i < QUESTIONS.length - 1){ state.i++; renderQuestion(); }
+    else { finish(); }
+  }, 190);
+}
+
+function back(){
+  if (state.i === 0) return;
+  state.i--; renderQuestion();
+}
+
+function finish(){
+  $('#qbar').style.width = '100%';
+  const res = computeResult();
+  renderResult(res);
+  $('#quiz').classList.add('hide');
+  $('#result').classList.remove('hide');
+  window.scrollTo({ top: 0, behavior: 'auto' });
+}
+
+function computeResult(){
+  const score = {}; Object.keys(GROUPS).forEach(k => score[k] = 0);
+  let xs = 0, ys = 0, xmin = 0, xmax = 0, ymin = 0, ymax = 0;
+  state.answers.forEach((k, qi) => {
+    const q = QUESTIONS[qi]; const o = q.o[k]; if (!o) return;
+    score[o.a] += o.w;
+    score[o.s] += 1;
+    xs += o.x || 0; ys += o.y || 0;
+    xmin += Math.min.apply(null, q.o.map(v => v.x || 0));
+    xmax += Math.max.apply(null, q.o.map(v => v.x || 0));
+    ymin += Math.min.apply(null, q.o.map(v => v.y || 0));
+    ymax += Math.max.apply(null, q.o.map(v => v.y || 0));
+  });
+  const rank = Object.keys(score).sort((a, b) => score[b] - score[a]);
+  const gid = rank[0];
+  const nx = (xmax > xmin) ? (xs - xmin) / (xmax - xmin) : 0.5;
+  const ny = (ymax > ymin) ? (ys - ymin) / (ymax - ymin) : 0.5;
+  const xIdx = nx < 0.38 ? 0 : nx > 0.62 ? 2 : 1;
+  const yIdx = ny < 0.38 ? 0 : ny > 0.62 ? 2 : 1;
+  const slot = yIdx * 3 + xIdx;
+  const pool = CHARS.filter(c => c.group === gid);
+  const char = pool[slot] || pool[4];
+  const total = Object.values(score).reduce((a, b) => a + b, 0) || 1;
+  return {
+    gid, char, score, rank,
+    xs, ys, xIdx, yIdx,
+    pct: Math.round(score[gid] / total * 100),
+    social: Math.round(nx * 100),
+    drive: Math.round(ny * 100)
+  };
+}
+
+function renderResult(r){
+  const g = GROUPS[r.gid];
+  const c = r.char;
+  $('#figbox').innerHTML = figure(r.gid, c);
+  $('#eyebrow').textContent = '你的水浒人格 · 一百零八将之一';
+  $('#rname').textContent = c.name;
+  $('#rnick').innerHTML = g.sub + ' · 绰号 <b>' + c.nick + '</b>';
+  $('#rstar').textContent = (c.star.charAt(0) === '天' ? '三十六天罡' : '七十二地煞');
+  $('#tagline').textContent = '「' + g.name + '」— ' + g.tag;
+  $('#quote').textContent = c.line;
+  $('#core').textContent = g.core;
+  $('#pos').textContent = g.pos;
+  $('#scene').textContent = g.scene;
+  $('#socialtxt').textContent = g.social;
+
+  $('#strong').innerHTML = g.strong.map(t => '<li>' + t + '</li>').join('');
+  $('#weak').innerHTML = g.weak.map(t => '<li>' + t + '</li>').join('');
+
+  const dimNames = ['义气','智谋','胆勇','定力','灵动'];
+  $('#dims').innerHTML = dimNames.map((n, i) =>
+    '<div class="dim"><u style="text-decoration:none">' + n + '</u><i><b data-w="' + g.dims[i] + '"></b></i><s>' + g.dims[i] + '</s></div>'
+  ).join('');
+
+  const mc = CHARS.find(x => x.name === g.match);
+  const cc = CHARS.find(x => x.name === g.clash);
+  $('#pair').innerHTML =
+    '<div class="p good"><span>天生搭档</span><b>' + (mc ? mc.nick + '·' + mc.name : g.match) + '</b><i>' + (mc ? mc.star : '') + '</i></div>' +
+    '<div class="p"><span>最难合拍</span><b>' + (cc ? cc.nick + '·' + cc.name : g.clash) + '</b><i>' + (cc ? cc.star : '') + '</i></div>';
+
+  const top = r.rank.slice(0, 4);
+  const maxS = Math.max.apply(null, top.map(k => r.score[k]));
+  $('#alts').innerHTML = top.map(k =>
+    '<div class="alt"><u>' + GROUPS[k].name + '</u><i><b style="width:' + Math.round(r.score[k] / maxS * 100) + '%"></b></i><s>' + r.score[k] + '</s></div>'
+  ).join('');
+
+  $('#axis').innerHTML =
+    '<div class="dim"><u style="text-decoration:none">外放度</u><i><b data-w="' + r.social + '"></b></i><s>' + r.social + '</s></div>' +
+    '<div class="dim"><u style="text-decoration:none">刚烈度</u><i><b data-w="' + r.drive + '"></b></i><s>' + r.drive + '</s></div>';
+
+  requestAnimationFrame(() => {
+    $$('.dim i b').forEach(b => { b.style.width = b.dataset.w + '%'; });
+  });
+
+  window.__result = r;
+}
+
+function copyText(text, ok, fail){
+  function legacy(){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;border:0;padding:0';
+    document.body.appendChild(ta);
+    var done = false;
+    try {
+      ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+      done = document.execCommand('copy');
+    } catch (e) { done = false; }
+    document.body.removeChild(ta);
+    if (done) { ok(); return; }
+    fail();
+  }
+  if (navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(ok).catch(legacy);
+  } else {
+    legacy();
+  }
+}
+
+function shareResult(){
+  const r = window.__result; if (!r) return;
+  const g = GROUPS[r.gid], c = r.char;
+  const text = '我的水浒人格是【' + c.nick + '·' + c.name + '】（' + c.star + '）\n' + g.name + ' · ' + g.sub + '\n判词：' + c.line + '\n' + (location.href.split('#')[0]);
+  const payload = { title: '水浒一百单八将 · 性格图鉴', text: text };
+  const copied = () => toast('已复制，去发给朋友 :)');
+  if (navigator.share){
+    navigator.share(payload).catch(function(err){
+      if (err && err.name === 'AbortError') return;
+      copyText(text, copied, () => showCopyBox(text));
+    });
+  } else {
+    copyText(text, copied, () => showCopyBox(text));
+  }
+}
+
+function showCopyBox(text){
+  var old = document.getElementById('copyBox'); if (old) old.parentNode.removeChild(old);
+  var wrap = document.createElement('div');
+  wrap.id = 'copyBox';
+  wrap.className = 'copybox';
+  wrap.innerHTML = '<div class="copybox-in">'
+    + '<div class="copybox-t">长按下面的文字 → 全选 → 复制</div>'
+    + '<textarea readonly></textarea>'
+    + '<button class="btn red" type="button">完成</button>'
+    + '</div>';
+  document.body.appendChild(wrap);
+  var ta = wrap.querySelector('textarea');
+  ta.value = text;
+  setTimeout(function(){ ta.focus(); ta.setSelectionRange(0, text.length); }, 60);
+  wrap.querySelector('button').onclick = function(){ document.body.removeChild(wrap); };
+  wrap.addEventListener('click', function(e){ if (e.target === wrap) document.body.removeChild(wrap); });
+}
+
+function toast(msg){
+  const t = $('#toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(t.__t); t.__t = setTimeout(() => t.classList.remove('on'), 1900);
+}
+
+let __lockY = 0;
+function lockScroll(){
+  __lockY = window.scrollY || window.pageYOffset || 0;
+  const b = document.body;
+  b.style.position = 'fixed';
+  b.style.top = -__lockY + 'px';
+  b.style.left = '0';
+  b.style.right = '0';
+  b.style.width = '100%';
+  b.style.overflow = 'hidden';
+}
+function unlockScroll(){
+  const b = document.body;
+  b.style.position = '';
+  b.style.top = '';
+  b.style.left = '';
+  b.style.right = '';
+  b.style.width = '';
+  b.style.overflow = '';
+  window.scrollTo(0, __lockY || 0);
+}
+
+function openAtlas(){
+  const me = window.__result ? window.__result.char.name : null;
+  let html = '';
+  Object.keys(GROUPS).forEach(gid => {
+    const g = GROUPS[gid];
+    html += '<div class="grp-title">' + g.name + ' · ' + g.sub + '</div><div class="grid">';
+    CHARS.filter(c => c.group === gid).forEach(c => {
+      html += '<div class="cell' + (c.name === me ? ' me' : '') + '"><b>' + c.name + '</b><span>' + c.nick + '</span><span>' + c.star + '</span></div>';
+    });
+    html += '</div>';
+  });
+  $('#atlasBody').innerHTML = html;
+  $('#atlas').classList.remove('hide');
+  lockScroll();
+}
+function closeAtlas(){
+  if ($('#atlas').classList.contains('hide')) return;
+  $('#atlas').classList.add('hide');
+  unlockScroll();
+}
+
+document.addEventListener('keydown', e => {
+  if (!$('#quiz').classList.contains('hide')){
+    const n = parseInt(e.key, 10);
+    if (n >= 1 && n <= 4) pick(n - 1);
+    if (e.key === 'Backspace'){ e.preventDefault(); back(); }
+  } else if (e.key === 'Escape') closeAtlas();
+});
+
+$('#startBtn').onclick = startQuiz;
+$('#backBtn').onclick = back;
+$('#shareBtn').onclick = shareResult;
+$('#againBtn').onclick = startQuiz;
+$('#atlasBtn').onclick = openAtlas;
+$('#atlasClose').onclick = closeAtlas;
+$('#atlas').onclick = e => { if (e.target.id === 'atlas') closeAtlas(); };
+
+</script>
+</body>
+</html>
